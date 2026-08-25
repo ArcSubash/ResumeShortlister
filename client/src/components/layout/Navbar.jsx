@@ -41,22 +41,22 @@ const Navbar = () => {
       {/* Right Controls */}
       <div className="flex items-center gap-3">
         {/* Notifications */}
-        <button className="relative w-9 h-9 rounded-xl bg-dark-100 dark:bg-dark-800 flex items-center justify-center text-dark-500 hover:text-primary-500 transition-colors">
+        <button className="relative w-9 h-9 rounded-xl bg-dark-100 dark:bg-dark-800 flex items-center justify-center text-dark-500 hover:text-brand-500 transition-colors">
           <Bell className="w-4 h-4" />
-          <span className="absolute top-1.5 right-1.5 w-2 h-2 bg-primary-500 rounded-full" />
+          <span className="absolute top-1.5 right-1.5 w-2 h-2 bg-brand-500 rounded-full" />
         </button>
 
         {/* Theme Toggle */}
         <motion.button
           whileTap={{ scale: 0.9, rotate: 180 }}
           onClick={toggleTheme}
-          className="w-9 h-9 rounded-xl bg-dark-100 dark:bg-dark-800 flex items-center justify-center text-dark-500 hover:text-primary-500 transition-colors"
+          className="w-9 h-9 rounded-xl bg-dark-100 dark:bg-dark-800 flex items-center justify-center text-dark-500 hover:text-brand-500 transition-colors"
         >
           {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
         </motion.button>
 
         {/* Avatar */}
-        <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-primary-500 to-accent-500 flex items-center justify-center text-white text-sm font-bold">
+        <div className="w-9 h-9 rounded-xl bg-brand-500 flex items-center justify-center text-white text-sm font-bold">
           R
         </div>
       </div>

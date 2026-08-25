@@ -5,55 +5,53 @@
  * highly accurate resume analysis, job matching, and structured data generation.
  */
 
-import OpenAI from 'openai';
+import { GoogleGenerativeAI } from '@google/generative-ai';
 import dotenv from 'dotenv';
 
 dotenv.config();
 
-const openrouter = new OpenAI({
-  apiKey: process.env.OPENROUTER_API_KEY,
-  baseURL: 'https://openrouter.ai/api/v1',
-  defaultHeaders: {
-    'HTTP-Referer': 'http://localhost:3000', // Optional, for OpenRouter rankings
-    'X-Title': 'AI Resume Shortlister'
-  }
-});
+const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
 
-// Recommended models: 'google/gemini-2.5-flash' or 'meta-llama/llama-3.3-70b-instruct' or 'openrouter/free'
-const MODEL = 'openrouter/free';
+// We'll use the gemini-3.6-flash model for speed and cost efficiency
+const MODEL_NAME = 'gemini-3.6-flash';
 
 /**
- * Helper: send a prompt to OpenRouter and parse the JSON response
+ * Helper: send a prompt to Gemini and parse the JSON response
  */
 const askOpenRouter = async (prompt) => {
-  try {
-    const response = await openrouter.chat.completions.create({
-      model: MODEL,
-      messages: [
-        {
-          role: 'system',
-          content: 'You are an expert resume analyst, HR professional, and recruiter. You always return responses in strict valid JSON format as requested.'
-        },
-        {
-          role: 'user',
-          content: prompt
+  const maxRetries = 3;
+  let delay = 1500;
+
+  for (let attempt = 1; attempt <= maxRetries; attempt++) {
+    try {
+      const model = genAI.getGenerativeModel({ 
+        model: MODEL_NAME,
+        systemInstruction: "You are an expert resume analyst, HR professional, and recruiter. You always return responses in strict valid JSON format as requested. Do not include markdown codeblocks."
+      });
+
+      const result = await model.generateContent(prompt);
+      const response = await result.response;
+      let text = response.text().trim();
+      
+      // Strip markdown code fences if present (e.g. ```json ... ```)
+      text = text.replace(/```json\n?/gi, '').replace(/```\n?/g, '').trim();
+
+      return JSON.parse(text);
+    } catch (error) {
+      console.warn(`Gemini API attempt ${attempt} failed: ${error.message}`);
+      
+      if (attempt === maxRetries) {
+        console.error('Gemini API error (final attempt):', error.message);
+        if (error instanceof SyntaxError) {
+          throw new Error('AI returned an invalid response format. Please try again.');
         }
-      ]
-    });
-
-    let text = response.choices[0].message.content.trim();
-    
-    // Strip markdown code fences if present (e.g. ```json ... ```)
-    text = text.replace(/```json\n?/gi, '').replace(/```\n?/g, '').trim();
-
-    return JSON.parse(text);
-  } catch (error) {
-    console.error('OpenRouter API error:', error.message);
-    if (error instanceof SyntaxError) {
-      console.error('Failed to parse OpenRouter response as JSON. Raw text was:', error.message);
-      throw new Error('AI returned an invalid response format. Please try again.');
+        throw new Error(`AI analysis failed after ${maxRetries} retries: ${error.message}`);
+      }
+      
+      // Wait before retrying (exponential backoff)
+      await new Promise(resolve => setTimeout(resolve, delay));
+      delay *= 2;
     }
-    throw new Error(`AI analysis failed: ${error.message}`);
   }
 };
 
@@ -179,6 +177,71 @@ Match Recommendation must be exactly one of:
 - "Weak Match" (overall < 50)
 
 All scores must be integers between 0 and 100.
+`;
+
+  return askOpenRouter(prompt);
+};
+
+/**
+ * Match multiple resumes against a job description in a single prompt
+ * @param {Array<Object>} resumes - List of resumes (each with _id, candidateName, extractedText)
+ * @param {string} jobDescription - Job description text
+ * @param {string[]} requiredSkills - Required skills list
+ * @returns {Promise<Object>} Object containing results array
+ */
+export const matchMultipleResumesToJob = async (resumes, jobDescription, requiredSkills = []) => {
+  const resumesData = resumes.map(r => ({
+    id: r._id.toString(),
+    name: r.candidateName,
+    text: r.extractedText?.substring(0, 3000) || ''
+  }));
+
+  const prompt = `
+Compare the following candidate resumes against the job description and evaluate how well each candidate matches.
+
+JOB DESCRIPTION:
+"""
+${jobDescription.substring(0, 4000)}
+"""
+
+REQUIRED SKILLS: ${requiredSkills.join(', ') || 'Not specified'}
+
+CANDIDATES RESUMES TO MATCH:
+${resumesData.map((r, i) => `
+--- CANDIDATE #${i+1} ---
+ID: ${r.id}
+Name: ${r.name}
+Resume Text:
+${r.text}
+`).join('\n')}
+
+For each candidate, calculate match scores (overall, skill, experience, education, keyword) out of 100, identify matched skills, missing skills, select a match recommendation (Excellent Match / Strong Match / Average Match / Weak Match), and write a short analysis.
+
+Return a JSON object containing a "results" array with this exact structure:
+{
+  "results": [
+    {
+      "resumeId": "The candidate ID provided",
+      "matchScores": {
+        "overall": 85,
+        "skill": 90,
+        "experience": 80,
+        "education": 75,
+        "keyword": 85
+      },
+      "matchedSkills": ["list of skills that match the job requirements"],
+      "missingSkills": ["list of required skills missing from the resume"],
+      "matchRecommendation": "Excellent Match",
+      "analysis": "Short analysis paragraph"
+    }
+  ]
+}
+
+Match Recommendation guidelines:
+- "Excellent Match" (overall >= 85)
+- "Strong Match" (overall >= 70)
+- "Average Match" (overall >= 50)
+- "Weak Match" (overall < 50)
 `;
 
   return askOpenRouter(prompt);

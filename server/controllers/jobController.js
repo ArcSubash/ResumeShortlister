@@ -10,7 +10,7 @@ import { fileURLToPath } from 'url';
 import Job from '../models/Job.js';
 import Resume from '../models/Resume.js';
 import { parseFile } from '../services/fileParser.js';
-import { matchResumeToJob } from '../services/geminiService.js';
+import { matchMultipleResumesToJob } from '../services/geminiService.js';
 import { asyncHandler } from '../middleware/errorHandler.js';
 import { successResponse, errorResponse } from '../utils/helpers.js';
 
@@ -138,36 +138,48 @@ export const matchResumes = asyncHandler(async (req, res) => {
   const matchResults = [];
   const errors = [];
 
-  for (const resume of resumes) {
-    try {
-      const matchData = await matchResumeToJob(
-        resume.extractedText,
-        job.description,
-        job.requiredSkills
-      );
+  try {
+    // Match all resumes in a single bulk AI request
+    const bulkMatchData = await matchMultipleResumesToJob(resumes, job.description, job.requiredSkills);
+    const resultsArray = bulkMatchData.results || [];
 
-      // Update resume with match data
-      resume.jobMatch = job._id;
-      resume.matchScores = matchData.matchScores || {};
-      resume.matchedSkills = matchData.matchedSkills || [];
-      resume.missingSkills = matchData.missingSkills || [];
-      resume.matchRecommendation = matchData.matchRecommendation || 'Weak Match';
+    // Save matches to MongoDB
+    for (const result of resultsArray) {
+      try {
+        const resume = resumes.find(r => r._id.toString() === result.resumeId);
+        if (!resume) continue;
 
-      await resume.save();
+        resume.jobMatch = job._id;
+        resume.matchScores = result.matchScores || {};
+        resume.matchedSkills = result.matchedSkills || [];
+        resume.missingSkills = result.missingSkills || [];
+        resume.matchRecommendation = result.matchRecommendation || 'Weak Match';
 
-      matchResults.push({
-        resumeId: resume._id,
-        candidateName: resume.candidateName,
-        matchScores: resume.matchScores,
-        matchRecommendation: resume.matchRecommendation,
-        matchedSkills: resume.matchedSkills,
-        missingSkills: resume.missingSkills
-      });
+        await resume.save();
 
-    } catch (error) {
-      console.error(`Error matching ${resume.candidateName}:`, error.message);
-      errors.push({ candidate: resume.candidateName, error: error.message });
+        matchResults.push({
+          resumeId: resume._id,
+          candidateName: resume.candidateName,
+          matchScores: resume.matchScores,
+          matchRecommendation: resume.matchRecommendation,
+          matchedSkills: resume.matchedSkills,
+          missingSkills: resume.missingSkills
+        });
+      } catch (saveError) {
+        console.error(`Error saving match for resume ID ${result.resumeId}:`, saveError.message);
+      }
     }
+
+    // Add any resumes that the AI missed in the response array as errors or with default scores
+    const matchedIds = matchResults.map(r => r.resumeId.toString());
+    const unmatchedResumes = resumes.filter(r => !matchedIds.includes(r._id.toString()));
+    for (const resume of unmatchedResumes) {
+      errors.push({ candidate: resume.candidateName, error: 'AI did not return match data for this candidate in bulk response.' });
+    }
+
+  } catch (aiError) {
+    console.error('Bulk matching failed:', aiError.message);
+    return errorResponse(res, `Matching failed: ${aiError.message}`, 500);
   }
 
   // Sort by overall match score descending

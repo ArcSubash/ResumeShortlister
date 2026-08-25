@@ -1,0 +1,1062 @@
+[
+  {
+    "filename": "1787677998069-154168588-Resume_4_Sneha_Iyer.pdf",
+    "originalName": "Resume_4_Sneha_Iyer.pdf",
+    "fileSize": 2054,
+    "mimeType": "application/pdf",
+    "extractedText": "%PDF-1.4\n%���� ReportLab Generated PDF document (opensource)\n1 0 obj\n<<\n/F1 2 0 R /F2 3 0 R\n>>\nendobj\n2 0 obj\n<<\n/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font\n>>\nendobj\n3 0 obj\n<<\n/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font\n>>\nendobj\n4 0 obj\n<<\n/Contents 8 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 7 0 R /Resources <<\n/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]\n>> /Rotate 0 /Trans <<\n\n>> \n  /Type /Page\n>>\nendobj\n5 0 obj\n<<\n/PageMode /UseNone /Pages 7 0 R /Type /Catalog\n>>\nendobj\n6 0 obj\n<<\n/Author (\\(anonymous\\)) /CreationDate (D:20260708134434+00'00') /Creator (\\(unspecified\\)) /Keywords () /ModDate (D:20260708134434+00'00') /Producer (ReportLab PDF Library - \\(opensource\\)) \n  /Subject (\\(unspecified\\)) /Title (\\(anonymous\\)) /Trapped /False\n>>\nendobj\n7 0 obj\n<<\n/Count 1 /Kids [ 4 0 R ] /Type /Pages\n>>\nendobj\n8 0 obj\n<<\n/Filter [ /ASCII85Decode /FlateDecode ] /Length 642\n>>\nstream\nGat=h9lHLd&;KZQ'm!&QRsHe+S5\\g><gK2s#tR4_@DJB!#Mk(pm]Z)2CIaCi:shlTR,*&MSM(%CHV\"$.\"i)U=O'`/((QobokBN)9K.%W9*0IupK+J*F3+9<&m0d]s[K^#rls\"LRB-.KHaorD9Y$AGU6it[X`\"/t5al\"M3\\>-8lTRI-f'.!$TEd>QS+7-Ok]<bhRH\\>TDdoJsH^PN))r\"_snrIch'PT65nM%fe:D<_Y-D0AP2/UUZ^aheF<\\aRdJY7!2uqGFG!oib=>6tqp]0hb0]+g-NlqTqh)K7Tb+Pui=4&Mj9<>a;6rc`3OaEBpN5W#Y<GradKVKPetY`af)sV4;E`_B-0ObEB2r<]44CFGB&RLNu$+nMB4\\FS_R]#,^<BHMfs]jA9<UC0\"AFGf5P`_Yg&KG$RX\\:1gF(H2g!5(NZSq2/k0b,RYsH<gHeU)21[:h,u83q^^gTrb!rj#gMXE96@`m6UuXfZmqGr[EOmO/IIqr;K5]Y:5]q^;u\\kE:RG1R^#@4k/stbSG+PZ:_U?a.iA^$V6kd2Y\"DU#G)c!G'WpNf$T&H85>.cKAX.dal/tb;U(!BB?h8pd,=3pG-%!Pt,)/M-(/(U@3a^:;_lt/8HNe7imV+gP/$lJpDF:kJF~>endstream\nendobj\nxref\n0 9\n0000000000 65535 f \n0000000061 00000 n \n0000000102 00000 n \n0000000209 00000 n \n0000000321 00000 n \n0000000524 00000 n \n0000000592 00000 n \n0000000872 00000 n \n0000000931 00000 n \ntrailer\n<<\n/ID \n[<823fa92a80ca734a43ff96f5bd2a1117><823fa92a80ca734a43ff96f5bd2a1117>]\n% ReportLab generated PDF document -- digest (opensource)\n\n/Info 6 0 R\n/Root 5 0 R\n/Size 9\n>>\nstartxref\n1663\n%%EOF\n",
+    "candidateName": "Unknown Candidate",
+    "email": "",
+    "phone": "",
+    "skills": {
+      "programming": [],
+      "frameworks": [],
+      "databases": [],
+      "tools": [],
+      "softSkills": []
+    },
+    "education": [],
+    "projects": [],
+    "experience": [],
+    "certifications": [],
+    "achievements": [],
+    "aiScore": 0,
+    "atsScore": 0,
+    "grammarScore": 0,
+    "formattingScore": 0,
+    "readabilityScore": 0,
+    "aiSummary": "The input provided consists of raw, compressed PDF binary code rather than extracted plain text. Consequently, no textual content, personal details, skills, or experience could be parsed. To receive a complete evaluation, please provide the plain text representation of the resume.",
+    "strengths": [],
+    "weaknesses": [
+      "Input text is unparsed PDF binary data",
+      "No readable text available for analysis"
+    ],
+    "missingSections": [
+      "Contact Information",
+      "Summary",
+      "Skills",
+      "Work Experience",
+      "Education",
+      "Projects"
+    ],
+    "suggestions": [
+      "Paste the plain text extracted from the resume instead of raw PDF file streams.",
+      "Ensure the PDF parser extracts human-readable text prior to submission."
+    ],
+    "recommendations": "Please re-submit the resume as plain text or standard readable text format to perform a detailed assessment.",
+    "_id": "3a8d7a83d8599dfb4793f660",
+    "createdAt": "2026-08-25T17:13:25.292Z",
+    "updatedAt": "2026-08-25T17:20:10.618Z",
+    "jobMatch": "87cc836a840e442ea2a6ad16",
+    "matchScores": {
+      "overall": 0,
+      "skill": 0,
+      "experience": 0,
+      "education": 0,
+      "keyword": 0
+    },
+    "matchedSkills": [],
+    "missingSkills": [
+      "MongoDB",
+      "React",
+      "Node.js",
+      "AI"
+    ],
+    "matchRecommendation": "Weak Match"
+  },
+  {
+    "filename": "1787677998071-384581254-Resume_5_Karan_Patel.pdf",
+    "originalName": "Resume_5_Karan_Patel.pdf",
+    "fileSize": 2056,
+    "mimeType": "application/pdf",
+    "extractedText": "\n\nKaran Patel\nEmail: karan@example.com\nPhone: +91-9587654325\nProfessional Summary\nSoftware developer with 5 years of experience building scalable web applications.\nSkills\nAngular, .NET, SQL Server\nExperience\n5 years as Software Engineer at DemoTech Solutions.\nEducation\nB.Tech in Information Technology\nProjects\nAI Resume Analyzer, E-commerce Platform, Task Manager\nCertifications\nAWS Cloud Practitioner, Google Cloud Skills Boost",
+    "candidateName": "Karan Patel",
+    "email": "karan@example.com",
+    "phone": "+91-9587654325",
+    "skills": {
+      "programming": [],
+      "frameworks": [
+        "Angular",
+        ".NET"
+      ],
+      "databases": [
+        "SQL Server"
+      ],
+      "tools": [
+        "AWS",
+        "Google Cloud"
+      ],
+      "softSkills": []
+    },
+    "education": [
+      {
+        "degree": "B.Tech in Information Technology",
+        "institution": "",
+        "year": "",
+        "gpa": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "AI Resume Analyzer",
+        "description": "",
+        "technologies": []
+      },
+      {
+        "name": "E-commerce Platform",
+        "description": "",
+        "technologies": []
+      },
+      {
+        "name": "Task Manager",
+        "description": "",
+        "technologies": []
+      }
+    ],
+    "experience": [
+      {
+        "title": "Software Engineer",
+        "company": "DemoTech Solutions",
+        "duration": "5 years",
+        "description": "5 years as Software Engineer at DemoTech Solutions building scalable web applications."
+      }
+    ],
+    "certifications": [
+      "AWS Cloud Practitioner",
+      "Google Cloud Skills Boost"
+    ],
+    "achievements": [],
+    "aiScore": 58,
+    "atsScore": 62,
+    "grammarScore": 90,
+    "formattingScore": 55,
+    "readabilityScore": 75,
+    "aiSummary": "Karan Patel is a Software Developer with 5 years of experience in web application development using Angular, .NET, and SQL Server. He holds cloud certifications from AWS and Google Cloud, showcasing a commitment to continuous learning. However, his resume is overly concise and lacks critical details regarding specific achievements, educational institutions, and project descriptions.",
+    "strengths": [
+      "5 years of continuous software development experience",
+      "Core technology stack covering frontend (Angular), backend (.NET), and database (SQL Server)",
+      "Cloud certifications from major platforms (AWS, Google Cloud)"
+    ],
+    "weaknesses": [
+      "Experience section lacks specific job responsibilities and measurable outcomes",
+      "Project section lacks descriptions, technical details, and results",
+      "Education entry is missing institution name and graduation year"
+    ],
+    "missingSections": [
+      "Achievements / Awards",
+      "Detailed Work Responsibilities",
+      "Languages"
+    ],
+    "suggestions": [
+      "Expand work experience with bullet points highlighting technical contributions and quantifiable impact (e.g., reduced load times by 20%).",
+      "Include university name and graduation date under Education.",
+      "Add short descriptions and technical details (tech stack used) for each listed project.",
+      "Add soft skills and specific developer tools/version control systems used."
+    ],
+    "recommendations": "The candidate has a solid 5-year background in full-stack development, but the resume is too sparse. Expanding on work experience using action verbs and adding detailed project descriptions will significantly improve ATS optimization and recruiter appeal.",
+    "_id": "b6fe521a6bbe357bcafc2b5c",
+    "createdAt": "2026-08-25T17:13:40.677Z",
+    "updatedAt": "2026-08-25T17:20:10.651Z",
+    "jobMatch": "87cc836a840e442ea2a6ad16",
+    "matchScores": {
+      "overall": 45,
+      "skill": 25,
+      "experience": 80,
+      "education": 80,
+      "keyword": 45
+    },
+    "matchedSkills": [
+      "AI"
+    ],
+    "missingSkills": [
+      "MongoDB",
+      "React",
+      "Node.js"
+    ],
+    "matchRecommendation": "Weak Match"
+  },
+  {
+    "filename": "1787677998072-988802400-Resume_6_Meera_Singh.pdf",
+    "originalName": "Resume_6_Meera_Singh.pdf",
+    "fileSize": 2064,
+    "mimeType": "application/pdf",
+    "extractedText": "\n\nKaran Patel\nEmail: karan@example.com\nPhone: +91-9587654325\nProfessional Summary\nSoftware developer with 5 years of experience building scalable web applications.\nSkills\nAngular, .NET, SQL Server\nExperience\n5 years as Software Engineer at DemoTech Solutions.\nEducation\nB.Tech in Information Technology\nProjects\nAI Resume Analyzer, E-commerce Platform, Task Manager\nCertifications\nAWS Cloud Practitioner, Google Cloud Skills Boost",
+    "candidateName": "Karan Patel",
+    "email": "karan@example.com",
+    "phone": "+91-9587654325",
+    "skills": {
+      "programming": [],
+      "frameworks": [
+        "Angular",
+        ".NET"
+      ],
+      "databases": [
+        "SQL Server"
+      ],
+      "tools": [],
+      "softSkills": []
+    },
+    "education": [
+      {
+        "degree": "B.Tech in Information Technology",
+        "institution": "",
+        "year": "",
+        "gpa": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "AI Resume Analyzer",
+        "description": "",
+        "technologies": []
+      },
+      {
+        "name": "E-commerce Platform",
+        "description": "",
+        "technologies": []
+      },
+      {
+        "name": "Task Manager",
+        "description": "",
+        "technologies": []
+      }
+    ],
+    "experience": [
+      {
+        "title": "Software Engineer",
+        "company": "DemoTech Solutions",
+        "duration": "5 years",
+        "description": "Building scalable web applications."
+      }
+    ],
+    "certifications": [
+      "AWS Cloud Practitioner",
+      "Google Cloud Skills Boost"
+    ],
+    "achievements": [],
+    "aiScore": 62,
+    "atsScore": 58,
+    "grammarScore": 90,
+    "formattingScore": 55,
+    "readabilityScore": 70,
+    "aiSummary": "Karan Patel is a Software Developer with 5 years of experience focused on building scalable web applications. He possesses core technical skills in Angular, .NET, and SQL Server, complemented by cloud certifications from AWS and Google Cloud. However, his resume lacks detailed accomplishment metrics, employment date ranges, and project descriptions.",
+    "strengths": [
+      "Solid 5-year background as a Software Engineer",
+      "Relevant cloud certifications (AWS Cloud Practitioner & Google Cloud)",
+      "Clear tech stack alignment across frontend, backend, and databases"
+    ],
+    "weaknesses": [
+      "Work experience lacks bullet points detailing specific achievements or metrics",
+      "Missing college/university name and completion date in Education",
+      "Projects lack context, descriptions, and technology details"
+    ],
+    "missingSections": [
+      "Achievements",
+      "Languages"
+    ],
+    "suggestions": [
+      "Expand work experience at DemoTech Solutions with 3-5 bullet points using action verbs and measurable results.",
+      "Add detailed descriptions, repository/demo links, and tech stacks used for each project.",
+      "Provide the institution name and graduation year in the Education section."
+    ],
+    "recommendations": "Karan has strong foundational experience and certifications, but the resume is too brief. Elaborating on project details and quantifiable professional achievements will dramatically improve recruiter interest and ATS scores.",
+    "_id": "f2ab9d1399c928c3719a1055",
+    "createdAt": "2026-08-25T17:14:05.356Z",
+    "updatedAt": "2026-08-25T17:20:10.688Z",
+    "jobMatch": "87cc836a840e442ea2a6ad16",
+    "matchScores": {
+      "overall": 45,
+      "skill": 25,
+      "experience": 80,
+      "education": 80,
+      "keyword": 45
+    },
+    "matchedSkills": [
+      "AI"
+    ],
+    "missingSkills": [
+      "MongoDB",
+      "React",
+      "Node.js"
+    ],
+    "matchRecommendation": "Weak Match"
+  },
+  {
+    "filename": "1787677998072-929779463-Resume_7_Vikram_Rao.pdf",
+    "originalName": "Resume_7_Vikram_Rao.pdf",
+    "fileSize": 2061,
+    "mimeType": "application/pdf",
+    "extractedText": "\n\nVikram Rao\nEmail: vikram@example.com\nPhone: +91-9787654327\nProfessional Summary\nSoftware developer with 6 years of experience building scalable web applications.\nSkills\nDevOps, Kubernetes, AWS, Linux\nExperience\n6 years as Software Engineer at DemoTech Solutions.\nEducation\nB.Tech in Information Technology\nProjects\nAI Resume Analyzer, E-commerce Platform, Task Manager\nCertifications\nAWS Cloud Practitioner, Google Cloud Skills Boost",
+    "candidateName": "Vikram Rao",
+    "email": "vikram@example.com",
+    "phone": "+91-9787654327",
+    "skills": {
+      "programming": [],
+      "frameworks": [],
+      "databases": [],
+      "tools": [
+        "DevOps",
+        "Kubernetes",
+        "AWS",
+        "Linux"
+      ],
+      "softSkills": []
+    },
+    "education": [
+      {
+        "degree": "B.Tech in Information Technology",
+        "institution": "",
+        "year": "",
+        "gpa": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "AI Resume Analyzer",
+        "description": "",
+        "technologies": []
+      },
+      {
+        "name": "E-commerce Platform",
+        "description": "",
+        "technologies": []
+      },
+      {
+        "name": "Task Manager",
+        "description": "",
+        "technologies": []
+      }
+    ],
+    "experience": [
+      {
+        "title": "Software Engineer",
+        "company": "DemoTech Solutions",
+        "duration": "6 years",
+        "description": "Software developer with 6 years of experience building scalable web applications."
+      }
+    ],
+    "certifications": [
+      "AWS Cloud Practitioner",
+      "Google Cloud Skills Boost"
+    ],
+    "achievements": [],
+    "aiScore": 58,
+    "atsScore": 52,
+    "grammarScore": 90,
+    "formattingScore": 55,
+    "readabilityScore": 70,
+    "aiSummary": "Vikram Rao is a Software Engineer with 6 years of experience building scalable web applications, supported by foundational DevOps and cloud skills in AWS and Kubernetes. He holds certifications from AWS and Google Cloud, demonstrating a solid technical baseline. However, the resume is excessively brief and lacks technical depth, bullet points, metrics, and project details. Expanding on past contributions and core programming tools will significantly enhance his overall profile.",
+    "strengths": [
+      "Solid 6 years of software engineering experience",
+      "Relevant cloud and infrastructure skills (AWS, Kubernetes, DevOps)",
+      "Industry-recognized certifications in cloud platforms"
+    ],
+    "weaknesses": [
+      "Lacks explicit programming languages (e.g., Python, Java, JavaScript) in the skills section",
+      "Missing details, tech stacks, and results for key projects",
+      "Education missing institution name and graduation year",
+      "Work experience lacks quantified achievements and bullet points"
+    ],
+    "missingSections": [
+      "Achievements/Awards",
+      "Languages"
+    ],
+    "suggestions": [
+      "Detail specific programming languages and web frameworks used across your career.",
+      "Elaborate on work experience using bullet points formatted with action verbs and quantified impact (e.g., performance improvements, scale handled).",
+      "Add short descriptions and technical tools used for each listed project.",
+      "Include the institution name and year of completion under Education."
+    ],
+    "recommendations": "The candidate has valuable experience and certifications, but the current resume format is too sparse to effectively pass ATS screening or impress hiring managers. Expanding experience descriptions, clarifying programming skills, and detailing personal projects are highly recommended.",
+    "_id": "91099217f46e300db4437180",
+    "createdAt": "2026-08-25T17:14:46.888Z",
+    "updatedAt": "2026-08-25T17:20:10.717Z",
+    "jobMatch": "87cc836a840e442ea2a6ad16",
+    "matchScores": {
+      "overall": 45,
+      "skill": 20,
+      "experience": 85,
+      "education": 80,
+      "keyword": 40
+    },
+    "matchedSkills": [
+      "AI"
+    ],
+    "missingSkills": [
+      "MongoDB",
+      "React",
+      "Node.js"
+    ],
+    "matchRecommendation": "Weak Match"
+  },
+  {
+    "filename": "1787677998073-125421190-Resume_8_Ananya_Das.pdf",
+    "originalName": "Resume_8_Ananya_Das.pdf",
+    "fileSize": 2051,
+    "mimeType": "application/pdf",
+    "extractedText": "\n\nAnanya Das\nEmail: ananya@example.com\nPhone: +91-9887654328\nProfessional Summary\nSoftware developer with 2 years of experience building scalable web applications.\nSkills\nFlutter, Firebase, Dart\nExperience\n2 years as Software Engineer at DemoTech Solutions.\nEducation\nB.Tech in Information Technology\nProjects\nAI Resume Analyzer, E-commerce Platform, Task Manager\nCertifications\nAWS Cloud Practitioner, Google Cloud Skills Boost",
+    "candidateName": "Ananya Das",
+    "email": "ananya@example.com",
+    "phone": "+91-9887654328",
+    "skills": {
+      "programming": [
+        "Dart"
+      ],
+      "frameworks": [
+        "Flutter"
+      ],
+      "databases": [
+        "Firebase"
+      ],
+      "tools": [
+        "Firebase",
+        "AWS",
+        "Google Cloud"
+      ],
+      "softSkills": []
+    },
+    "education": [
+      {
+        "degree": "B.Tech in Information Technology",
+        "institution": "",
+        "year": "",
+        "gpa": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "AI Resume Analyzer",
+        "description": "",
+        "technologies": []
+      },
+      {
+        "name": "E-commerce Platform",
+        "description": "",
+        "technologies": []
+      },
+      {
+        "name": "Task Manager",
+        "description": "",
+        "technologies": []
+      }
+    ],
+    "experience": [
+      {
+        "title": "Software Engineer",
+        "company": "DemoTech Solutions",
+        "duration": "2 years",
+        "description": "Building scalable web applications."
+      }
+    ],
+    "certifications": [
+      "AWS Cloud Practitioner",
+      "Google Cloud Skills Boost"
+    ],
+    "achievements": [],
+    "aiScore": 62,
+    "atsScore": 65,
+    "grammarScore": 90,
+    "formattingScore": 60,
+    "readabilityScore": 85,
+    "aiSummary": "Ananya Das is a Software Engineer with 2 years of experience specializing in building web and mobile applications using Flutter, Dart, and Firebase. She holds cloud certifications from AWS and Google Cloud alongside a degree in Information Technology. Her resume provides a solid foundation but lacks specific project details, educational context, and detailed achievements under her work experience.",
+    "strengths": [
+      "Focused mobile and frontend tech stack (Flutter, Dart, Firebase)",
+      "Recognized cloud certifications from AWS and Google Cloud",
+      "Clear, concise contact information and layout"
+    ],
+    "weaknesses": [
+      "Lack of detail and bullet points for work experience",
+      "Missing descriptions and technology stacks for projects",
+      "Missing educational institution name and graduation dates"
+    ],
+    "missingSections": [
+      "Achievements",
+      "Soft Skills",
+      "Languages"
+    ],
+    "suggestions": [
+      "Add 3-4 detailed bullet points under work experience describing tasks, technologies used, and outcomes.",
+      "Include descriptions and specific tech stacks for projects listed (AI Resume Analyzer, E-commerce Platform, Task Manager).",
+      "Provide the name of the institution for the B.Tech degree along with graduation year.",
+      "Quantify impact using metrics (e.g., improved application load times by 20%)."
+    ],
+    "recommendations": "Expand key sections such as Work Experience and Projects with action verbs, tech details, and quantifiable outcomes to improve resume completeness and boost ATS performance.",
+    "_id": "2fb62320a4c4db366d7d06af",
+    "createdAt": "2026-08-25T17:15:26.452Z",
+    "updatedAt": "2026-08-25T17:20:10.750Z",
+    "jobMatch": "87cc836a840e442ea2a6ad16",
+    "matchScores": {
+      "overall": 35,
+      "skill": 20,
+      "experience": 40,
+      "education": 80,
+      "keyword": 35
+    },
+    "matchedSkills": [
+      "AI"
+    ],
+    "missingSkills": [
+      "MongoDB",
+      "React",
+      "Node.js"
+    ],
+    "matchRecommendation": "Weak Match"
+  },
+  {
+    "filename": "1787677998073-633062294-Resume_9_Rohit_Gupta.pdf",
+    "originalName": "Resume_9_Rohit_Gupta.pdf",
+    "fileSize": 2052,
+    "mimeType": "application/pdf",
+    "extractedText": "\n\nAnanya Das\nEmail: ananya@example.com\nPhone: +91-9887654328\nProfessional Summary\nSoftware developer with 2 years of experience building scalable web applications.\nSkills\nFlutter, Firebase, Dart\nExperience\n2 years as Software Engineer at DemoTech Solutions.\nEducation\nB.Tech in Information Technology\nProjects\nAI Resume Analyzer, E-commerce Platform, Task Manager\nCertifications\nAWS Cloud Practitioner, Google Cloud Skills Boost",
+    "candidateName": "Ananya Das",
+    "email": "ananya@example.com",
+    "phone": "+91-9887654328",
+    "skills": {
+      "programming": [
+        "Dart"
+      ],
+      "frameworks": [
+        "Flutter"
+      ],
+      "databases": [
+        "Firebase"
+      ],
+      "tools": [
+        "AWS",
+        "Google Cloud Platform",
+        "Firebase"
+      ],
+      "softSkills": []
+    },
+    "education": [
+      {
+        "degree": "B.Tech in Information Technology",
+        "institution": "",
+        "year": "",
+        "gpa": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "AI Resume Analyzer",
+        "description": "",
+        "technologies": []
+      },
+      {
+        "name": "E-commerce Platform",
+        "description": "",
+        "technologies": []
+      },
+      {
+        "name": "Task Manager",
+        "description": "",
+        "technologies": []
+      }
+    ],
+    "experience": [
+      {
+        "title": "Software Engineer",
+        "company": "DemoTech Solutions",
+        "duration": "2 years",
+        "description": "Building scalable web applications."
+      }
+    ],
+    "certifications": [
+      "AWS Cloud Practitioner",
+      "Google Cloud Skills Boost"
+    ],
+    "achievements": [],
+    "aiScore": 58,
+    "atsScore": 52,
+    "grammarScore": 90,
+    "formattingScore": 50,
+    "readabilityScore": 68,
+    "aiSummary": "Ananya Das is a Software Engineer with 2 years of experience at DemoTech Solutions, specializing in building scalable web and mobile applications using Flutter, Dart, and Firebase. She holds a B.Tech in Information Technology and cloud certifications from AWS and Google Cloud. While the resume outlines key competencies and certifications, it lacks detail regarding project impact, work accomplishments, and specific academic metadata.",
+    "strengths": [
+      "Relevant skill set tailored for mobile/web app development (Flutter, Dart, Firebase)",
+      "Valuable industry certifications (AWS Cloud Practitioner, Google Cloud Skills Boost)",
+      "Clear structure with core resume sections present"
+    ],
+    "weaknesses": [
+      "Work experience section lacks detailed bullet points, technical achievements, and quantifiable metrics",
+      "Education details are incomplete (missing university name and graduation year)",
+      "Projects section lists project names without descriptions, technologies used, or repository/live links"
+    ],
+    "missingSections": [
+      "Detailed Work Experience / Responsibilities",
+      "Links / Portfolio / GitHub"
+    ],
+    "suggestions": [
+      "Expand the work experience entry with 3-4 bullet points using action verbs to detail responsibilities and measurable achievements.",
+      "Add detailed descriptions, specific technologies used, and links to live demos or GitHub repositories for each project.",
+      "Include the institution name, location, and year of graduation in the Education section.",
+      "Incorporate key metrics (e.g., app downloads, performance improvements, user engagement) to demonstrate business impact."
+    ],
+    "recommendations": "The resume has a solid foundation with clear technical focus and certifications. However, it is currently too high-level and minimalist. Expanding project details, work achievements, and educational context will significantly improve both ATS pass rates and recruiter interest.",
+    "_id": "532561b57b7fb116eeefec47",
+    "createdAt": "2026-08-25T17:15:45.502Z",
+    "updatedAt": "2026-08-25T17:20:10.780Z",
+    "jobMatch": "87cc836a840e442ea2a6ad16",
+    "matchScores": {
+      "overall": 35,
+      "skill": 20,
+      "experience": 40,
+      "education": 80,
+      "keyword": 35
+    },
+    "matchedSkills": [
+      "AI"
+    ],
+    "missingSkills": [
+      "MongoDB",
+      "React",
+      "Node.js"
+    ],
+    "matchRecommendation": "Weak Match"
+  },
+  {
+    "filename": "1787677998073-257232519-Resume_10_Nisha_Kapoor.pdf",
+    "originalName": "Resume_10_Nisha_Kapoor.pdf",
+    "fileSize": 2063,
+    "mimeType": "application/pdf",
+    "extractedText": "\n\nNisha Kapoor\nEmail: nisha@example.com\nPhone: +91-910876543210\nProfessional Summary\nSoftware developer with 2 years of experience building scalable web applications.\nSkills\nReact Native, Node.js, MongoDB\nExperience\n2 years as Software Engineer at DemoTech Solutions.\nEducation\nB.Tech in Information Technology\nProjects\nAI Resume Analyzer, E-commerce Platform, Task Manager\nCertifications\nAWS Cloud Practitioner, Google Cloud Skills Boost",
+    "candidateName": "Nisha Kapoor",
+    "email": "nisha@example.com",
+    "phone": "+91-910876543210",
+    "skills": {
+      "programming": [],
+      "frameworks": [
+        "React Native",
+        "Node.js"
+      ],
+      "databases": [
+        "MongoDB"
+      ],
+      "tools": [
+        "AWS",
+        "Google Cloud"
+      ],
+      "softSkills": []
+    },
+    "education": [
+      {
+        "degree": "B.Tech in Information Technology",
+        "institution": "",
+        "year": "",
+        "gpa": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "AI Resume Analyzer",
+        "description": "",
+        "technologies": []
+      },
+      {
+        "name": "E-commerce Platform",
+        "description": "",
+        "technologies": []
+      },
+      {
+        "name": "Task Manager",
+        "description": "",
+        "technologies": []
+      }
+    ],
+    "experience": [
+      {
+        "title": "Software Engineer",
+        "company": "DemoTech Solutions",
+        "duration": "2 years",
+        "description": ""
+      }
+    ],
+    "certifications": [
+      "AWS Cloud Practitioner",
+      "Google Cloud Skills Boost"
+    ],
+    "achievements": [],
+    "aiScore": 58,
+    "atsScore": 52,
+    "grammarScore": 90,
+    "formattingScore": 50,
+    "readabilityScore": 70,
+    "aiSummary": "Nisha Kapoor is a Software Engineer with 2 years of professional experience building scalable web applications. She possesses core technical competencies in React Native, Node.js, and MongoDB, complemented by AWS and Google Cloud certifications. Her resume highlights fundamental technical projects, though expanding on project impact and specific job responsibilities would significantly strengthen her application.",
+    "strengths": [
+      "Solid stack of in-demand web and mobile technologies (Node.js, React Native, MongoDB)",
+      "Holds industry-recognized cloud certifications from AWS and Google Cloud",
+      "Has 2 years of core software engineering industry experience"
+    ],
+    "weaknesses": [
+      "Work experience section lacks detailed bullet points, responsibilities, and quantified metrics",
+      "Projects section missing descriptive explanations, tech stacks used, and outcomes",
+      "Education missing institution name, graduation year, and GPA details"
+    ],
+    "missingSections": [
+      "Detailed Work Experience Responsibilities",
+      "Languages",
+      "Education Dates and Institution"
+    ],
+    "suggestions": [
+      "Expand the Software Engineer role with bullet points demonstrating key achievements, metrics, and technical contributions",
+      "Add technical details, project links/URLs, and key features to each listed project",
+      "Include university name and graduation dates under the Education section to improve ATS completeness"
+    ],
+    "recommendations": "The resume provides a good base of technical skills and certifications, but it is currently too concise. Add descriptive details to work experience and projects, including specific achievements and tools used, to improve ATS parsing and recruiter engagement.",
+    "_id": "44f715d8fa062165f88f3412",
+    "createdAt": "2026-08-25T17:16:06.571Z",
+    "updatedAt": "2026-08-25T17:20:10.810Z",
+    "jobMatch": "87cc836a840e442ea2a6ad16",
+    "matchScores": {
+      "overall": 65,
+      "skill": 75,
+      "experience": 40,
+      "education": 80,
+      "keyword": 70
+    },
+    "matchedSkills": [
+      "MongoDB",
+      "Node.js",
+      "AI"
+    ],
+    "missingSkills": [
+      "React"
+    ],
+    "matchRecommendation": "Average Match"
+  },
+  {
+    "filename": "1787677998074-677411712-Resume_1_Aarav_Sharma.pdf",
+    "originalName": "Resume_1_Aarav_Sharma.pdf",
+    "fileSize": 2076,
+    "mimeType": "application/pdf",
+    "extractedText": "\n\nAarav Sharma\nEmail: aarav@example.com\nPhone: +91-9187654321\nProfessional Summary\nSoftware developer with 2 years of experience building scalable web applications.\nSkills\nReact, Node.js, MongoDB, Express, JavaScript\nExperience\n2 years as Software Engineer at DemoTech Solutions.\nEducation\nB.Tech in Information Technology\nProjects\nAI Resume Analyzer, E-commerce Platform, Task Manager\nCertifications\nAWS Cloud Practitioner, Google Cloud Skills Boost",
+    "candidateName": "Aarav Sharma",
+    "email": "aarav@example.com",
+    "phone": "+91-9187654321",
+    "skills": {
+      "programming": [
+        "JavaScript"
+      ],
+      "frameworks": [
+        "React",
+        "Node.js",
+        "Express"
+      ],
+      "databases": [
+        "MongoDB"
+      ],
+      "tools": [],
+      "softSkills": []
+    },
+    "education": [
+      {
+        "degree": "B.Tech in Information Technology",
+        "institution": "",
+        "year": "",
+        "gpa": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "AI Resume Analyzer",
+        "description": "",
+        "technologies": []
+      },
+      {
+        "name": "E-commerce Platform",
+        "description": "",
+        "technologies": []
+      },
+      {
+        "name": "Task Manager",
+        "description": "",
+        "technologies": []
+      }
+    ],
+    "experience": [
+      {
+        "title": "Software Engineer",
+        "company": "DemoTech Solutions",
+        "duration": "2 years",
+        "description": "Worked as a Software Engineer building scalable web applications."
+      }
+    ],
+    "certifications": [
+      "AWS Cloud Practitioner",
+      "Google Cloud Skills Boost"
+    ],
+    "achievements": [],
+    "aiScore": 62,
+    "atsScore": 55,
+    "grammarScore": 90,
+    "formattingScore": 60,
+    "readabilityScore": 75,
+    "aiSummary": "Aarav Sharma is a Software Engineer with 2 years of professional experience in full-stack web development, utilizing technologies such as React, Node.js, Express, and MongoDB. He holds a B.Tech in Information Technology alongside cloud certifications from AWS and Google. However, the resume is very minimal and lacks detailed descriptions of duties, educational institutions, and project implementations.",
+    "strengths": [
+      "Relevant full-stack technical skill set (MERN stack)",
+      "Includes industry-recognized certifications (AWS, Google Cloud)",
+      "Clean, easy-to-read contact information and layout structure"
+    ],
+    "weaknesses": [
+      "Lacks detailed work responsibilities and quantifiable achievements",
+      "Project descriptions and technology breakdowns are missing entirely",
+      "Missing key education details such as institution name and graduation year"
+    ],
+    "missingSections": [
+      "Detailed Project Descriptions",
+      "Achievements and Awards",
+      "Soft Skills"
+    ],
+    "suggestions": [
+      "Expand work experience with action-oriented bullet points demonstrating impact and quantifiable results.",
+      "Provide descriptions, key features, and technology stacks used for each listed project.",
+      "Include university/college name and dates for the B.Tech degree.",
+      "Add developer tools (e.g., Git, Docker, Postman) and soft skills to round out the skills section."
+    ],
+    "recommendations": "The resume provides a good base with relevant technical skills and certifications, but requires substantial detail expansion to effectively showcase candidate capabilities to recruiters and clear ATS screeners.",
+    "_id": "443ebbf7c0f5b0dfddb7c5d1",
+    "createdAt": "2026-08-25T17:16:32.497Z",
+    "updatedAt": "2026-08-25T17:20:10.844Z",
+    "jobMatch": "87cc836a840e442ea2a6ad16",
+    "matchScores": {
+      "overall": 75,
+      "skill": 95,
+      "experience": 45,
+      "education": 80,
+      "keyword": 90
+    },
+    "matchedSkills": [
+      "MongoDB",
+      "React",
+      "Node.js",
+      "AI"
+    ],
+    "missingSkills": [],
+    "matchRecommendation": "Strong Match"
+  },
+  {
+    "filename": "1787677998074-882864005-Resume_2_Priya_Nair.pdf",
+    "originalName": "Resume_2_Priya_Nair.pdf",
+    "fileSize": 2062,
+    "mimeType": "application/pdf",
+    "extractedText": "\n\nAarav Sharma\nEmail: aarav@example.com\nPhone: +91-9187654321\nProfessional Summary\nSoftware developer with 2 years of experience building scalable web applications.\nSkills\nReact, Node.js, MongoDB, Express, JavaScript\nExperience\n2 years as Software Engineer at DemoTech Solutions.\nEducation\nB.Tech in Information Technology\nProjects\nAI Resume Analyzer, E-commerce Platform, Task Manager\nCertifications\nAWS Cloud Practitioner, Google Cloud Skills Boost",
+    "candidateName": "Aarav Sharma",
+    "email": "aarav@example.com",
+    "phone": "+91-9187654321",
+    "skills": {
+      "programming": [
+        "JavaScript"
+      ],
+      "frameworks": [
+        "React",
+        "Node.js",
+        "Express"
+      ],
+      "databases": [
+        "MongoDB"
+      ],
+      "tools": [
+        "AWS",
+        "Google Cloud Platform"
+      ],
+      "softSkills": []
+    },
+    "education": [
+      {
+        "degree": "B.Tech in Information Technology",
+        "institution": "",
+        "year": "",
+        "gpa": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "AI Resume Analyzer",
+        "description": "",
+        "technologies": []
+      },
+      {
+        "name": "E-commerce Platform",
+        "description": "",
+        "technologies": []
+      },
+      {
+        "name": "Task Manager",
+        "description": "",
+        "technologies": []
+      }
+    ],
+    "experience": [
+      {
+        "title": "Software Engineer",
+        "company": "DemoTech Solutions",
+        "duration": "2 years",
+        "description": "Software Engineer with 2 years of experience building scalable web applications."
+      }
+    ],
+    "certifications": [
+      "AWS Cloud Practitioner",
+      "Google Cloud Skills Boost"
+    ],
+    "achievements": [],
+    "aiScore": 58,
+    "atsScore": 52,
+    "grammarScore": 90,
+    "formattingScore": 50,
+    "readabilityScore": 75,
+    "aiSummary": "Aarav Sharma is a Software Developer with 2 years of experience specializing in full-stack web development using the MERN stack (MongoDB, Express, React, Node.js). He holds a B.Tech in Information Technology as well as cloud certifications from AWS and Google. While his technical foundation is strong, the resume suffers from extreme brevity, missing key details like dates, project descriptions, and measurable impact in his work history.",
+    "strengths": [
+      "In-demand core full-stack tech stack (MERN)",
+      "Valuable cloud certifications (AWS Cloud Practitioner, GCP)",
+      "Clear and simple layout for basic contact and summary details"
+    ],
+    "weaknesses": [
+      "Work experience lacks detailed bullet points, accomplishments, and metrics",
+      "Project entries only list names without descriptions or tech stacks",
+      "Education section is missing university name, location, and dates",
+      "Overall content is too brief to effectively rank high in ATS searches"
+    ],
+    "missingSections": [
+      "Achievements/Awards",
+      "Detailed Work Experience Responsibilities",
+      "Soft Skills"
+    ],
+    "suggestions": [
+      "Expand work experience at DemoTech Solutions into 3-4 detailed bullet points starting with strong action verbs.",
+      "Include project details, key features developed, and specific tech stack components used for each project.",
+      "Add university/college name and graduation year or date range under Education.",
+      "Quantify impact using numbers, percentages, or measurable outcomes (e.g., 'improved performance by 20%')."
+    ],
+    "recommendations": "The resume provides a decent high-level summary, but requires significant expansion to be competitive. Elaborate on work history, add context to projects, and ensure all educational metadata (dates, institution) is present.",
+    "_id": "6e04b82d60cf3f6bc1f1643b",
+    "createdAt": "2026-08-25T17:16:46.839Z",
+    "updatedAt": "2026-08-25T17:20:10.882Z",
+    "jobMatch": "87cc836a840e442ea2a6ad16",
+    "matchScores": {
+      "overall": 75,
+      "skill": 95,
+      "experience": 45,
+      "education": 80,
+      "keyword": 90
+    },
+    "matchedSkills": [
+      "MongoDB",
+      "React",
+      "Node.js",
+      "AI"
+    ],
+    "missingSkills": [],
+    "matchRecommendation": "Strong Match"
+  },
+  {
+    "filename": "1787677998075-890701970-Resume_3_Rahul_Verma.pdf",
+    "originalName": "Resume_3_Rahul_Verma.pdf",
+    "fileSize": 2061,
+    "mimeType": "application/pdf",
+    "extractedText": "\n\nRahul Verma\nEmail: rahul@example.com\nPhone: +91-9387654323\nProfessional Summary\nSoftware developer with 4 years of experience building scalable web applications.\nSkills\nJava, Spring Boot, MySQL, AWS\nExperience\n4 years as Software Engineer at DemoTech Solutions.\nEducation\nB.Tech in Information Technology\nProjects\nAI Resume Analyzer, E-commerce Platform, Task Manager\nCertifications\nAWS Cloud Practitioner, Google Cloud Skills Boost",
+    "candidateName": "Rahul Verma",
+    "email": "rahul@example.com",
+    "phone": "+91-9387654323",
+    "skills": {
+      "programming": [
+        "Java"
+      ],
+      "frameworks": [
+        "Spring Boot"
+      ],
+      "databases": [
+        "MySQL"
+      ],
+      "tools": [
+        "AWS"
+      ],
+      "softSkills": []
+    },
+    "education": [
+      {
+        "degree": "B.Tech in Information Technology",
+        "institution": "",
+        "year": "",
+        "gpa": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "AI Resume Analyzer",
+        "description": "",
+        "technologies": []
+      },
+      {
+        "name": "E-commerce Platform",
+        "description": "",
+        "technologies": []
+      },
+      {
+        "name": "Task Manager",
+        "description": "",
+        "technologies": []
+      }
+    ],
+    "experience": [
+      {
+        "title": "Software Engineer",
+        "company": "DemoTech Solutions",
+        "duration": "4 years",
+        "description": "4 years as Software Engineer at DemoTech Solutions."
+      }
+    ],
+    "certifications": [
+      "AWS Cloud Practitioner",
+      "Google Cloud Skills Boost"
+    ],
+    "achievements": [],
+    "aiScore": 60,
+    "atsScore": 55,
+    "grammarScore": 95,
+    "formattingScore": 50,
+    "readabilityScore": 75,
+    "aiSummary": "Rahul Verma is a Software Engineer with 4 years of experience specializing in backend web development using Java, Spring Boot, MySQL, and AWS. He possesses valuable industry certifications including AWS Cloud Practitioner and Google Cloud Skills Boost. However, his resume is extremely minimalist, lacking crucial details regarding specific responsibilities, project metrics, and education institution details. Expanding these sections will significantly enhance his professional presence and ATS score.",
+    "strengths": [
+      "Strong core backend stack featuring Java and Spring Boot",
+      "Relevant 4 years of professional software engineering experience",
+      "Holds recognized cloud certifications (AWS Cloud Practitioner)"
+    ],
+    "weaknesses": [
+      "Work experience lacks detailed accomplishment bullet points and metrics",
+      "Projects lack context, descriptions, and technology details",
+      "Education section missing institution name and year of completion"
+    ],
+    "missingSections": [
+      "Achievements / Awards",
+      "Languages",
+      "Social Links / GitHub Profile"
+    ],
+    "suggestions": [
+      "Elaborate on work experience using bullet points following the STAR (Situation, Task, Action, Result) method with quantifiable metrics",
+      "Add detailed descriptions and tech stacks for all listed projects (AI Resume Analyzer, E-commerce Platform, Task Manager)",
+      "Specify the university/institution name and graduation year in the Education section",
+      "Include soft skills and specific developer tools/version control systems (e.g., Git, Docker) used"
+    ],
+    "recommendations": "Rahul Verma has a solid foundational profile as a Java/Spring Boot developer with cloud exposure. To stand out to potential employers and pass automated ATS filters effectively, he must expand his brief entries into comprehensive, impact-oriented descriptions that quantify his past contributions.",
+    "_id": "3c0549b1e80513e5e73e23ad",
+    "createdAt": "2026-08-25T17:18:12.751Z",
+    "updatedAt": "2026-08-25T17:20:10.914Z",
+    "jobMatch": "87cc836a840e442ea2a6ad16",
+    "matchScores": {
+      "overall": 42,
+      "skill": 20,
+      "experience": 65,
+      "education": 80,
+      "keyword": 40
+    },
+    "matchedSkills": [
+      "AI"
+    ],
+    "missingSkills": [
+      "MongoDB",
+      "React",
+      "Node.js"
+    ],
+    "matchRecommendation": "Weak Match"
+  }
+]

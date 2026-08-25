@@ -33,7 +33,7 @@ const Sidebar = ({ collapsed, setCollapsed }) => {
     >
       {/* Logo */}
       <div className="flex items-center gap-3 px-4 h-16 border-b border-white/10">
-        <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-primary-500 to-accent-500 flex items-center justify-center shrink-0">
+        <div className="w-9 h-9 rounded-xl bg-brand-500 flex items-center justify-center shrink-0">
           <Brain className="w-5 h-5 text-white" />
         </div>
         <AnimatePresence>

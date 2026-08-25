@@ -7,17 +7,20 @@
 import pdfParse from 'pdf-parse';
 import mammoth from 'mammoth';
 
-/**
- * Parse a PDF file buffer and extract text content
- * @param {Buffer} buffer - PDF file buffer
- * @returns {Promise<string>} Extracted text
- */
 export const parsePDF = async (buffer) => {
   try {
     const data = await pdfParse(buffer);
     return data.text || '';
   } catch (error) {
-    console.error('PDF parsing error:', error.message);
+    console.error('PDF parsing error, attempting plain-text fallback:', error.message);
+    
+    // Check if it's actually a plain text file renamed to .pdf
+    const textContent = buffer.toString('utf-8');
+    if (textContent && textContent.trim().length > 20) {
+      console.log('Plain-text fallback succeeded.');
+      return textContent;
+    }
+    
     throw new Error('Failed to parse PDF file. The file may be corrupted or password-protected.');
   }
 };

@@ -1,25 +1,32 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
 @import "tailwindcss";
 
-/* ─── Custom Theme & Design Tokens ─────────────────────────── */
+/* ─── Custom Theme & Design Tokens (Humanist Palette) ───────── */
 @theme {
-  --color-primary-50: #eef2ff;
-  --color-primary-100: #e0e7ff;
-  --color-primary-200: #c7d2fe;
-  --color-primary-300: #a5b4fc;
-  --color-primary-400: #818cf8;
-  --color-primary-500: #6366f1;
-  --color-primary-600: #4f46e5;
-  --color-primary-700: #4338ca;
-  --color-primary-800: #3730a3;
-  --color-primary-900: #312e81;
+  --color-primary-50: #f8fafc;
+  --color-primary-100: #f1f5f9;
+  --color-primary-200: #e2e8f0;
+  --color-primary-300: #cbd5e1;
+  --color-primary-400: #94a3b8;
+  --color-primary-500: #475569;
+  --color-primary-600: #334155;
+  --color-primary-700: #1e293b;
+  --color-primary-800: #0f172a;
+  --color-primary-900: #020617;
 
-  --color-accent-400: #38bdf8;
-  --color-accent-500: #0ea5e9;
-  --color-accent-600: #0284c7;
+  /* Human Brand Colors: Indigo Navy & Warm Sage Accent */
+  --color-brand-50: #eef2ff;
+  --color-brand-100: #e0e7ff;
+  --color-brand-500: #4f46e5;
+  --color-brand-600: #4338ca;
+  --color-brand-700: #3730a3;
 
-  --color-success-400: #4ade80;
-  --color-success-500: #22c55e;
+  --color-accent-400: #34d399;
+  --color-accent-500: #10b981;
+  --color-accent-600: #059669;
+
+  --color-success-400: #34d399;
+  --color-success-500: #10b981;
 
   --color-warning-400: #fbbf24;
   --color-warning-500: #f59e0b;
@@ -27,18 +34,18 @@
   --color-danger-400: #f87171;
   --color-danger-500: #ef4444;
 
-  --color-dark-50: #f8fafc;
-  --color-dark-100: #f1f5f9;
-  --color-dark-200: #e2e8f0;
-  --color-dark-300: #cbd5e1;
-  --color-dark-400: #94a3b8;
-  --color-dark-500: #64748b;
-  --color-dark-600: #475569;
-  --color-dark-700: #334155;
-  --color-dark-800: #1e293b;
-  --color-dark-850: #172033;
-  --color-dark-900: #0f172a;
-  --color-dark-950: #020617;
+  --color-dark-50: #fafaf9;
+  --color-dark-100: #f5f5f4;
+  --color-dark-200: #e7e5e4;
+  --color-dark-300: #d6d3d1;
+  --color-dark-400: #a8a29e;
+  --color-dark-500: #78716c;
+  --color-dark-600: #57534e;
+  --color-dark-700: #44403c;
+  --color-dark-800: #292524;
+  --color-dark-850: #1c1917;
+  --color-dark-900: #12100f;
+  --color-dark-950: #0c0a09;
 }
 
 /* ─── Base Styles ─────────────────────────────────────────── */
@@ -53,77 +60,79 @@ html {
 }
 
 body {
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Light mode defaults */
+/* Light mode defaults: Warm Paper/Alabaster background */
 body {
-  background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 50%, #f0f9ff 100%);
-  color: #1e293b;
+  background-color: #fafaf9;
+  color: #292524;
 }
 
-/* Dark mode */
+/* Dark mode: Soft Deep Charcoal background */
 body.dark {
-  background: linear-gradient(135deg, #020617 0%, #0f172a 50%, #020617 100%);
-  color: #e2e8f0;
+  background-color: #12100f;
+  color: #e7e5e4;
 }
 
-/* ─── Glassmorphism Utilities ─────────────────────────────── */
+/* ─── Human Layout Panels ─────────────────────────────── */
 .glass {
-  background: rgba(255, 255, 255, 0.7);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid #e7e5e4;
 }
 
 .dark .glass {
-  background: rgba(15, 23, 42, 0.7);
-  border: 1px solid rgba(99, 102, 241, 0.15);
+  background: rgba(28, 25, 23, 0.9);
+  border-bottom: 1px solid #292524;
 }
 
 .glass-card {
-  background: rgba(255, 255, 255, 0.6);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.4);
-  border-radius: 16px;
-  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
-  transition: all 0.3s ease;
+  background: #ffffff;
+  border: 1px solid #e7e5e4;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.02);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .dark .glass-card {
-  background: rgba(30, 41, 59, 0.5);
-  border: 1px solid rgba(99, 102, 241, 0.1);
-  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+  background: #1c1917;
+  border: 1px solid #292524;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
 }
 
 .glass-card:hover {
-  box-shadow: 0 8px 40px rgba(99, 102, 241, 0.15);
-  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+  border-color: #cbd5e1;
+  transform: translateY(-1px);
+}
+
+.dark .glass-card:hover {
+  border-color: #44403c;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
 }
 
 .glass-sidebar {
-  background: rgba(255, 255, 255, 0.85);
-  backdrop-filter: blur(24px);
-  -webkit-backdrop-filter: blur(24px);
-  border-right: 1px solid rgba(255, 255, 255, 0.3);
+  background: #ffffff;
+  border-right: 1px solid #e7e5e4;
 }
 
 .dark .glass-sidebar {
-  background: rgba(15, 23, 42, 0.85);
-  border-right: 1px solid rgba(99, 102, 241, 0.1);
+  background: #1c1917;
+  border-right: 1px solid #292524;
 }
 
-/* ─── Gradient Text ───────────────────────────────────────── */
+/* ─── Gradient Text (Refined corporate brand transition) ──────── */
 .gradient-text {
-  background: linear-gradient(135deg, #6366f1, #0ea5e9, #6366f1);
+  background: linear-gradient(135deg, #4f46e5, #10b981, #4f46e5);
   background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
-  animation: gradient-shift 3s ease infinite;
+  animation: gradient-shift 4s ease infinite;
 }
 
 @keyframes gradient-shift {
@@ -131,7 +140,7 @@ body.dark {
   50% { background-position: 100% center; }
 }
 
-/* ─── Animated Background ─────────────────────────────────── */
+/* ─── Animated Background (Very subtle ambient warm/cool light) ── */
 .animated-bg {
   position: fixed;
   top: 0;
@@ -147,41 +156,33 @@ body.dark {
   content: '';
   position: absolute;
   border-radius: 50%;
-  filter: blur(80px);
-  opacity: 0.4;
-  animation: float 20s ease-in-out infinite;
+  filter: blur(120px);
+  opacity: 0.15;
+  transition: opacity 0.5s ease;
 }
 
 .animated-bg::before {
-  width: 500px;
-  height: 500px;
-  background: radial-gradient(circle, #6366f1, transparent);
-  top: -100px;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, #e0e7ff, transparent);
+  top: -200px;
   right: -100px;
 }
 
 .animated-bg::after {
-  width: 400px;
-  height: 400px;
-  background: radial-gradient(circle, #0ea5e9, transparent);
-  bottom: -100px;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, #d1fae5, transparent);
+  bottom: -200px;
   left: -100px;
-  animation-delay: -10s;
 }
 
 .dark .animated-bg::before {
-  opacity: 0.15;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.05), transparent);
 }
 
 .dark .animated-bg::after {
-  opacity: 0.1;
-}
-
-@keyframes float {
-  0%, 100% { transform: translate(0, 0) scale(1); }
-  25% { transform: translate(50px, -50px) scale(1.1); }
-  50% { transform: translate(-30px, 30px) scale(0.95); }
-  75% { transform: translate(40px, 20px) scale(1.05); }
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.04), transparent);
 }
 
 /* ─── Scrollbar ───────────────────────────────────────────── */
@@ -195,16 +196,16 @@ body.dark {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #94a3b8;
+  background: #cbd5e1;
   border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #6366f1;
+  background: #94a3b8;
 }
 
 .dark ::-webkit-scrollbar-thumb {
-  background: #475569;
+  background: #292524;
 }
 
 /* ─── Skeleton Animation ──────────────────────────────────── */
@@ -216,9 +217,9 @@ body.dark {
 .skeleton {
   background: linear-gradient(
     90deg,
-    #e2e8f0 25%,
-    #f1f5f9 50%,
-    #e2e8f0 75%
+    #f5f5f4 25%,
+    #e7e5e4 50%,
+    #f5f5f4 75%
   );
   background-size: 200% 100%;
   animation: shimmer 1.5s ease-in-out infinite;
@@ -228,37 +229,34 @@ body.dark {
 .dark .skeleton {
   background: linear-gradient(
     90deg,
-    #1e293b 25%,
-    #334155 50%,
-    #1e293b 75%
+    #1c1917 25%,
+    #292524 50%,
+    #1c1917 75%
   );
   background-size: 200% 100%;
 }
 
-/* ─── Score Ring ───────────────────────────────────────────── */
-.score-ring circle {
-  transition: stroke-dashoffset 1s ease-out;
-}
-
 /* ─── Drag & Drop Zone ────────────────────────────────────── */
 .drop-zone {
-  border: 2px dashed #cbd5e1;
-  border-radius: 16px;
-  transition: all 0.3s ease;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  background: #ffffff;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .drop-zone.active {
-  border-color: #6366f1;
-  background: rgba(99, 102, 241, 0.05);
+  border-color: #4f46e5;
+  background: #f5f3ff;
 }
 
 .dark .drop-zone {
-  border-color: #475569;
+  border-color: #292524;
+  background: #1c1917;
 }
 
 .dark .drop-zone.active {
-  border-color: #6366f1;
-  background: rgba(99, 102, 241, 0.1);
+  border-color: #4f46e5;
+  background: rgba(79, 70, 229, 0.05);
 }
 
 /* ─── Utility Classes ─────────────────────────────────────── */
@@ -280,43 +278,56 @@ body.dark {
 }
 
 .dark .section-title {
-  color: #f1f5f9;
+  color: #f5f5f4;
 }
 
-/* ─── Custom Button ───────────────────────────────────────── */
+/* ─── Custom Button (Solid humanist buttons) ────────────────── */
 .btn-primary {
-  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  background: #4f46e5;
   color: white;
   border: none;
-  padding: 10px 24px;
-  border-radius: 12px;
+  padding: 10px 20px;
+  border-radius: 8px;
   font-weight: 600;
+  font-size: 0.875rem;
   cursor: pointer;
-  transition: all 0.3s ease;
-  box-shadow: 0 4px 14px rgba(99, 102, 241, 0.3);
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
 }
 
 .btn-primary:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4);
+  background: #4338ca;
+  transform: translateY(-0.5px);
 }
 
 .btn-secondary {
-  background: rgba(99, 102, 241, 0.1);
-  color: #6366f1;
-  border: 1px solid rgba(99, 102, 241, 0.2);
-  padding: 10px 24px;
-  border-radius: 12px;
+  background: #ffffff;
+  color: #44403c;
+  border: 1px solid #e7e5e4;
+  padding: 10px 20px;
+  border-radius: 8px;
   font-weight: 600;
+  font-size: 0.875rem;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: all 0.2s ease;
+}
+
+.dark .btn-secondary {
+  background: #1c1917;
+  color: #e7e5e4;
+  border-color: #292524;
 }
 
 .btn-secondary:hover {
-  background: rgba(99, 102, 241, 0.2);
+  background: #f5f5f4;
+  border-color: #cbd5e1;
 }
 
-/* ─── Table Styles ────────────────────────────────────────── */
+.dark .btn-secondary:hover {
+  background: #292524;
+}
+
+/* ─── Table Styles (Flat clean tables) ─────────────────────── */
 .data-table {
   width: 100%;
   border-collapse: separate;
@@ -330,34 +341,35 @@ body.dark {
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: #64748b;
-  border-bottom: 1px solid #e2e8f0;
+  color: #78716c;
+  border-bottom: 1px solid #e7e5e4;
+  background: #fafaf9;
 }
 
 .dark .data-table th {
-  color: #94a3b8;
-  border-bottom-color: #334155;
+  color: #a8a29e;
+  border-bottom-color: #292524;
+  background: #1c1917;
 }
 
 .data-table td {
   padding: 12px 16px;
   font-size: 0.875rem;
-  border-bottom: 1px solid #f1f5f9;
+  border-bottom: 1px solid #f5f5f4;
 }
 
 .dark .data-table td {
-  border-bottom-color: #1e293b;
+  border-bottom-color: #292524;
 }
 
 .data-table tbody tr {
-  transition: all 0.2s ease;
+  transition: all 0.15s ease;
 }
 
 .data-table tbody tr:hover {
-  background: rgba(99, 102, 241, 0.04);
+  background: #f5f5f4;
 }
 
 .dark .data-table tbody tr:hover {
-  background: rgba(99, 102, 241, 0.08);
+  background: #292524;
 }
-

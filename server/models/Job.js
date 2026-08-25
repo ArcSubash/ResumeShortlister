@@ -5,7 +5,7 @@
  * Used to match against uploaded resumes.
  */
 
-import mongoose from 'mongoose';
+import mongoose from '../utils/mockMongoose.js';
 
 const jobSchema = new mongoose.Schema({
   title: {

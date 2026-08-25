@@ -7,7 +7,7 @@
 import express from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';
-import mongoose from 'mongoose';
+import mongoose from './utils/mockMongoose.js';
 import path from 'path';
 import { fileURLToPath } from 'url';
 

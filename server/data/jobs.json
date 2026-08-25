@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Senior software developer",
+    "company": "Google",
+    "description": "need a senior software developer. Ai skill required.",
+    "requiredSkills": [
+      "MongoDB",
+      "React",
+      "Node.js"
+    ],
+    "experience": "",
+    "location": "",
+    "salary": "",
+    "_id": "87cc836a840e442ea2a6ad16",
+    "createdAt": "2026-07-09T09:41:58.174Z",
+    "updatedAt": "2026-07-09T09:41:58.179Z"
+  }
+]

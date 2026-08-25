@@ -5,7 +5,7 @@
  * This is the core data model for the entire application.
  */
 
-import mongoose from 'mongoose';
+import mongoose from '../utils/mockMongoose.js';
 
 const resumeSchema = new mongoose.Schema({
   // ─── File Info ──────────────────────────────────────────
