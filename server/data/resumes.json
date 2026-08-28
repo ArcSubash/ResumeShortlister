@@ -46,21 +46,21 @@
     "recommendations": "Please re-submit the resume as plain text or standard readable text format to perform a detailed assessment.",
     "_id": "3a8d7a83d8599dfb4793f660",
     "createdAt": "2026-08-25T17:13:25.292Z",
-    "updatedAt": "2026-08-25T17:20:10.618Z",
+    "updatedAt": "2026-08-28T03:14:35.587Z",
     "jobMatch": "87cc836a840e442ea2a6ad16",
     "matchScores": {
-      "overall": 0,
+      "overall": 10,
       "skill": 0,
-      "experience": 0,
-      "education": 0,
-      "keyword": 0
+      "experience": 10,
+      "education": 10,
+      "keyword": 10
     },
     "matchedSkills": [],
     "missingSkills": [
       "MongoDB",
       "React",
       "Node.js",
-      "AI"
+      "AI / Machine Learning"
     ],
     "matchRecommendation": "Weak Match"
   },
@@ -156,24 +156,22 @@
     "recommendations": "The candidate has a solid 5-year background in full-stack development, but the resume is too sparse. Expanding on work experience using action verbs and adding detailed project descriptions will significantly improve ATS optimization and recruiter appeal.",
     "_id": "b6fe521a6bbe357bcafc2b5c",
     "createdAt": "2026-08-25T17:13:40.677Z",
-    "updatedAt": "2026-08-25T17:20:10.651Z",
+    "updatedAt": "2026-08-28T03:14:35.634Z",
     "jobMatch": "87cc836a840e442ea2a6ad16",
     "matchScores": {
-      "overall": 45,
-      "skill": 25,
-      "experience": 80,
-      "education": 80,
-      "keyword": 45
+      "overall": 52,
+      "skill": 35,
+      "experience": 75,
+      "education": 75,
+      "keyword": 50
     },
-    "matchedSkills": [
-      "AI"
-    ],
+    "matchedSkills": [],
     "missingSkills": [
       "MongoDB",
       "React",
       "Node.js"
     ],
-    "matchRecommendation": "Weak Match"
+    "matchRecommendation": "Average Match"
   },
   {
     "filename": "1787677998072-988802400-Resume_6_Meera_Singh.pdf",
@@ -262,24 +260,22 @@
     "recommendations": "Karan has strong foundational experience and certifications, but the resume is too brief. Elaborating on project details and quantifiable professional achievements will dramatically improve recruiter interest and ATS scores.",
     "_id": "f2ab9d1399c928c3719a1055",
     "createdAt": "2026-08-25T17:14:05.356Z",
-    "updatedAt": "2026-08-25T17:20:10.688Z",
+    "updatedAt": "2026-08-28T03:14:35.681Z",
     "jobMatch": "87cc836a840e442ea2a6ad16",
     "matchScores": {
-      "overall": 45,
-      "skill": 25,
-      "experience": 80,
-      "education": 80,
-      "keyword": 45
+      "overall": 52,
+      "skill": 35,
+      "experience": 75,
+      "education": 75,
+      "keyword": 50
     },
-    "matchedSkills": [
-      "AI"
-    ],
+    "matchedSkills": [],
     "missingSkills": [
       "MongoDB",
       "React",
       "Node.js"
     ],
-    "matchRecommendation": "Weak Match"
+    "matchRecommendation": "Average Match"
   },
   {
     "filename": "1787677998072-929779463-Resume_7_Vikram_Rao.pdf",
@@ -370,18 +366,16 @@
     "recommendations": "The candidate has valuable experience and certifications, but the current resume format is too sparse to effectively pass ATS screening or impress hiring managers. Expanding experience descriptions, clarifying programming skills, and detailing personal projects are highly recommended.",
     "_id": "91099217f46e300db4437180",
     "createdAt": "2026-08-25T17:14:46.888Z",
-    "updatedAt": "2026-08-25T17:20:10.717Z",
+    "updatedAt": "2026-08-28T03:14:35.732Z",
     "jobMatch": "87cc836a840e442ea2a6ad16",
     "matchScores": {
-      "overall": 45,
-      "skill": 20,
+      "overall": 48,
+      "skill": 25,
       "experience": 85,
-      "education": 80,
-      "keyword": 40
+      "education": 75,
+      "keyword": 45
     },
-    "matchedSkills": [
-      "AI"
-    ],
+    "matchedSkills": [],
     "missingSkills": [
       "MongoDB",
       "React",
@@ -483,18 +477,16 @@
     "recommendations": "Expand key sections such as Work Experience and Projects with action verbs, tech details, and quantifiable outcomes to improve resume completeness and boost ATS performance.",
     "_id": "2fb62320a4c4db366d7d06af",
     "createdAt": "2026-08-25T17:15:26.452Z",
-    "updatedAt": "2026-08-25T17:20:10.750Z",
+    "updatedAt": "2026-08-28T03:14:35.772Z",
     "jobMatch": "87cc836a840e442ea2a6ad16",
     "matchScores": {
-      "overall": 35,
-      "skill": 20,
-      "experience": 40,
-      "education": 80,
-      "keyword": 35
+      "overall": 42,
+      "skill": 30,
+      "experience": 45,
+      "education": 75,
+      "keyword": 40
     },
-    "matchedSkills": [
-      "AI"
-    ],
+    "matchedSkills": [],
     "missingSkills": [
       "MongoDB",
       "React",
@@ -595,18 +587,16 @@
     "recommendations": "The resume has a solid foundation with clear technical focus and certifications. However, it is currently too high-level and minimalist. Expanding project details, work achievements, and educational context will significantly improve both ATS pass rates and recruiter interest.",
     "_id": "532561b57b7fb116eeefec47",
     "createdAt": "2026-08-25T17:15:45.502Z",
-    "updatedAt": "2026-08-25T17:20:10.780Z",
+    "updatedAt": "2026-08-28T03:14:35.809Z",
     "jobMatch": "87cc836a840e442ea2a6ad16",
     "matchScores": {
-      "overall": 35,
-      "skill": 20,
-      "experience": 40,
-      "education": 80,
-      "keyword": 35
+      "overall": 42,
+      "skill": 30,
+      "experience": 45,
+      "education": 75,
+      "keyword": 40
     },
-    "matchedSkills": [
-      "AI"
-    ],
+    "matchedSkills": [],
     "missingSkills": [
       "MongoDB",
       "React",
@@ -705,19 +695,18 @@
     "recommendations": "The resume provides a good base of technical skills and certifications, but it is currently too concise. Add descriptive details to work experience and projects, including specific achievements and tools used, to improve ATS parsing and recruiter engagement.",
     "_id": "44f715d8fa062165f88f3412",
     "createdAt": "2026-08-25T17:16:06.571Z",
-    "updatedAt": "2026-08-25T17:20:10.810Z",
+    "updatedAt": "2026-08-28T03:14:35.844Z",
     "jobMatch": "87cc836a840e442ea2a6ad16",
     "matchScores": {
-      "overall": 65,
-      "skill": 75,
-      "experience": 40,
-      "education": 80,
-      "keyword": 70
+      "overall": 68,
+      "skill": 80,
+      "experience": 50,
+      "education": 75,
+      "keyword": 75
     },
     "matchedSkills": [
       "MongoDB",
-      "Node.js",
-      "AI"
+      "Node.js"
     ],
     "missingSkills": [
       "React"
@@ -816,20 +805,19 @@
     "recommendations": "The resume provides a good base with relevant technical skills and certifications, but requires substantial detail expansion to effectively showcase candidate capabilities to recruiters and clear ATS screeners.",
     "_id": "443ebbf7c0f5b0dfddb7c5d1",
     "createdAt": "2026-08-25T17:16:32.497Z",
-    "updatedAt": "2026-08-25T17:20:10.844Z",
+    "updatedAt": "2026-08-28T03:14:35.881Z",
     "jobMatch": "87cc836a840e442ea2a6ad16",
     "matchScores": {
-      "overall": 75,
+      "overall": 78,
       "skill": 95,
-      "experience": 45,
-      "education": 80,
+      "experience": 55,
+      "education": 75,
       "keyword": 90
     },
     "matchedSkills": [
       "MongoDB",
       "React",
-      "Node.js",
-      "AI"
+      "Node.js"
     ],
     "missingSkills": [],
     "matchRecommendation": "Strong Match"
@@ -930,20 +918,19 @@
     "recommendations": "The resume provides a decent high-level summary, but requires significant expansion to be competitive. Elaborate on work history, add context to projects, and ensure all educational metadata (dates, institution) is present.",
     "_id": "6e04b82d60cf3f6bc1f1643b",
     "createdAt": "2026-08-25T17:16:46.839Z",
-    "updatedAt": "2026-08-25T17:20:10.882Z",
+    "updatedAt": "2026-08-28T03:14:35.923Z",
     "jobMatch": "87cc836a840e442ea2a6ad16",
     "matchScores": {
-      "overall": 75,
+      "overall": 78,
       "skill": 95,
-      "experience": 45,
-      "education": 80,
+      "experience": 55,
+      "education": 75,
       "keyword": 90
     },
     "matchedSkills": [
       "MongoDB",
       "React",
-      "Node.js",
-      "AI"
+      "Node.js"
     ],
     "missingSkills": [],
     "matchRecommendation": "Strong Match"
@@ -1040,23 +1027,1162 @@
     "recommendations": "Rahul Verma has a solid foundational profile as a Java/Spring Boot developer with cloud exposure. To stand out to potential employers and pass automated ATS filters effectively, he must expand his brief entries into comprehensive, impact-oriented descriptions that quantify his past contributions.",
     "_id": "3c0549b1e80513e5e73e23ad",
     "createdAt": "2026-08-25T17:18:12.751Z",
-    "updatedAt": "2026-08-25T17:20:10.914Z",
+    "updatedAt": "2026-08-28T03:14:35.961Z",
     "jobMatch": "87cc836a840e442ea2a6ad16",
     "matchScores": {
-      "overall": 42,
-      "skill": 20,
+      "overall": 50,
+      "skill": 35,
       "experience": 65,
-      "education": 80,
-      "keyword": 40
+      "education": 75,
+      "keyword": 45
     },
-    "matchedSkills": [
-      "AI"
-    ],
+    "matchedSkills": [],
     "missingSkills": [
       "MongoDB",
       "React",
       "Node.js"
     ],
+    "matchRecommendation": "Average Match"
+  },
+  {
+    "filename": "1787838667421-297788548-02_Divya_Krishnan.pdf",
+    "originalName": "02_Divya_Krishnan.pdf",
+    "fileSize": 2299,
+    "mimeType": "application/pdf",
+    "extractedText": "\n\nDivya Krishnan\nData Scientist\ndivya.candidate@example.com | +91 90000 0002\nPROFESSIONAL SUMMARY\nData Scientist with 2.5 years of experience delivering practical software solutions. Experienced in modern\ntools, teamwork, problem solving, and project development.\nSKILLS\nPython, Pandas, NumPy, Scikit-learn, TensorFlow, SQL, Power BI, Machine Learning\nEXPERIENCE\nWorked as a Data Scientist at DemoTech Solutions for 2.5 years, contributing to production projects,\ndocumentation, testing, and continuous improvement.\nEDUCATION\nBachelor's degree in Computer Science / Information Technology\nPROJECTS\nCustomer churn prediction; sales forecasting\nCERTIFICATIONS\nRelevant professional certification and online technical coursework.",
+    "candidateName": "Divya Krishnan",
+    "email": "divya.candidate@example.com",
+    "phone": "+91 90000 0002",
+    "skills": {
+      "programming": [
+        "Python",
+        "SQL"
+      ],
+      "frameworks": [
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "TensorFlow"
+      ],
+      "databases": [
+        "SQL"
+      ],
+      "tools": [
+        "Power BI"
+      ],
+      "softSkills": [
+        "Teamwork",
+        "Problem Solving"
+      ]
+    },
+    "education": [
+      {
+        "degree": "Bachelor's degree in Computer Science / Information Technology",
+        "institution": "",
+        "year": "",
+        "gpa": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "Customer churn prediction",
+        "description": "Customer churn prediction project.",
+        "technologies": []
+      },
+      {
+        "name": "Sales forecasting",
+        "description": "Sales forecasting project.",
+        "technologies": []
+      }
+    ],
+    "experience": [
+      {
+        "title": "Data Scientist",
+        "company": "DemoTech Solutions",
+        "duration": "2.5 years",
+        "description": "Contributed to production projects, documentation, testing, and continuous improvement."
+      }
+    ],
+    "certifications": [
+      "Relevant professional certification and online technical coursework"
+    ],
+    "achievements": [],
+    "aiScore": 60,
+    "atsScore": 55,
+    "grammarScore": 90,
+    "formattingScore": 55,
+    "readabilityScore": 75,
+    "aiSummary": "Divya Krishnan is a Data Scientist with 2.5 years of industry experience working with core technologies like Python, SQL, Machine Learning libraries, and Power BI. While she has practical software development and modeling project experience, her resume lacks granular detail and quantitative metrics. Enhancing project breakdowns and specific work accomplishments will greatly strengthen her profile.",
+    "strengths": [
+      "Solid technical baseline with Python, SQL, and popular ML libraries",
+      "Direct experience in a Data Scientist role with production exposure",
+      "Clear project topics aligned with key data science domains (churn, forecasting)"
+    ],
+    "weaknesses": [
+      "Vague work experience details lacking quantifiable outcomes or metrics",
+      "Missing university/college name and graduation year in Education",
+      "Generic certification listing without specific titles or issuing bodies",
+      "Lack of technical details and scope for mentioned projects"
+    ],
+    "missingSections": [
+      "Achievements",
+      "Online Portfolio / GitHub / LinkedIn Links",
+      "Work History Dates / Timeline"
+    ],
+    "suggestions": [
+      "Quantify work achievements (e.g., improved model accuracy by X%, reduced churn by Y%).",
+      "Provide specific details for projects, including datasets, techniques used, and key evaluation metrics.",
+      "Name the institution and graduation year in the Education section.",
+      "List exact names of certifications along with issuing organizations and completion dates.",
+      "Add direct links to a GitHub profile, LinkedIn, or personal portfolio."
+    ],
+    "recommendations": "The candidate presents a good baseline technical background for a Data Scientist role. However, the resume needs significant detail expansion—adding measurable results, concrete project descriptions, clear educational details, and formal certification names—to stand out to hiring managers and pass ATS filters.",
+    "_id": "0553f6ecbb510f374b391829",
+    "createdAt": "2026-08-27T13:51:27.455Z",
+    "updatedAt": "2026-08-28T03:14:35.996Z",
+    "jobMatch": "87cc836a840e442ea2a6ad16",
+    "matchScores": {
+      "overall": 55,
+      "skill": 50,
+      "experience": 55,
+      "education": 75,
+      "keyword": 50
+    },
+    "matchedSkills": [],
+    "missingSkills": [
+      "MongoDB",
+      "React",
+      "Node.js"
+    ],
+    "matchRecommendation": "Average Match"
+  },
+  {
+    "filename": "1787838667421-68684097-03_Karthik_Reddy.pdf",
+    "originalName": "03_Karthik_Reddy.pdf",
+    "fileSize": 2307,
+    "mimeType": "application/pdf",
+    "extractedText": "\n\nKarthik Reddy\nJava Backend Developer\nkarthik.candidate@example.com | +91 90000 0003\nPROFESSIONAL SUMMARY\nJava Backend Developer with 4 years of experience delivering practical software solutions. Experienced in\nmodern tools, teamwork, problem solving, and project development.\nSKILLS\nJava, Spring Boot, Spring Security, Hibernate, JPA, MySQL, PostgreSQL, Redis, Docker\nEXPERIENCE\nWorked as a Java Backend Developer at DemoTech Solutions for 4 years, contributing to production projects,\ndocumentation, testing, and continuous improvement.\nEDUCATION\nBachelor's degree in Computer Science / Information Technology\nPROJECTS\nBanking API gateway; loan processing microservices\nCERTIFICATIONS\nRelevant professional certification and online technical coursework.",
+    "candidateName": "Karthik Reddy",
+    "email": "karthik.candidate@example.com",
+    "phone": "+91 90000 0003",
+    "skills": {
+      "programming": [
+        "Java"
+      ],
+      "frameworks": [
+        "Spring Boot",
+        "Spring Security",
+        "Hibernate",
+        "JPA"
+      ],
+      "databases": [
+        "MySQL",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "tools": [
+        "Docker"
+      ],
+      "softSkills": [
+        "Teamwork",
+        "Problem solving"
+      ]
+    },
+    "education": [
+      {
+        "degree": "Bachelor's degree in Computer Science / Information Technology",
+        "institution": "",
+        "year": "",
+        "gpa": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "Banking API gateway",
+        "description": "Banking API gateway implementation.",
+        "technologies": []
+      },
+      {
+        "name": "Loan processing microservices",
+        "description": "Microservices platform for loan processing.",
+        "technologies": []
+      }
+    ],
+    "experience": [
+      {
+        "title": "Java Backend Developer",
+        "company": "DemoTech Solutions",
+        "duration": "4 years",
+        "description": "Contributed to production projects, documentation, testing, and continuous improvement."
+      }
+    ],
+    "certifications": [
+      "Relevant professional certification and online technical coursework"
+    ],
+    "achievements": [],
+    "aiScore": 58,
+    "atsScore": 62,
+    "grammarScore": 88,
+    "formattingScore": 55,
+    "readabilityScore": 72,
+    "aiSummary": "Karthik Reddy is a Java Backend Developer with 4 years of experience featuring skills in Spring Boot, microservices, and relational/non-relational databases. The resume provides a good base of technical competencies but suffers from brief descriptions and placeholders. Enhancing the resume with quantified achievements, precise dates, and institution names will significantly strengthen his candidacy.",
+    "strengths": [
+      "Relevant backend skill set including Java, Spring Boot, Redis, and Docker",
+      "Clear job role focus as a Java Backend Developer",
+      "Concise section structure that is simple to follow"
+    ],
+    "weaknesses": [
+      "Vague work experience with a lack of quantified achievements and performance metrics",
+      "Generic descriptions for projects, education details, and certifications",
+      "Missing exact employment dates and university name"
+    ],
+    "missingSections": [
+      "Achievements and Awards"
+    ],
+    "suggestions": [
+      "Include specific start and end dates (Month/Year) for work history and graduation.",
+      "Elaborate on work experience using bullet points with action verbs and quantifiable metrics (e.g., improved API latency by 20%).",
+      "Specify exact names for certifications and the institution where the degree was completed.",
+      "Detail the specific technologies used and system features developed for each project."
+    ],
+    "recommendations": "Flesh out vague project and experience sections with specific technical details and measurable outcomes to pass ATS filters and attract hiring managers.",
+    "_id": "139915bf32c044452c1c9af1",
+    "createdAt": "2026-08-27T13:51:47.646Z",
+    "updatedAt": "2026-08-28T03:14:36.033Z",
+    "jobMatch": "87cc836a840e442ea2a6ad16",
+    "matchScores": {
+      "overall": 45,
+      "skill": 30,
+      "experience": 65,
+      "education": 75,
+      "keyword": 35
+    },
+    "matchedSkills": [],
+    "missingSkills": [
+      "MongoDB",
+      "React",
+      "Node.js",
+      "AI / Machine Learning"
+    ],
     "matchRecommendation": "Weak Match"
+  },
+  {
+    "filename": "1787838667422-989977554-04_Meera_Shah.pdf",
+    "originalName": "04_Meera_Shah.pdf",
+    "fileSize": 2302,
+    "mimeType": "application/pdf",
+    "extractedText": "\n\nKarthik Reddy\nJava Backend Developer\nkarthik.candidate@example.com | +91 90000 0003\nPROFESSIONAL SUMMARY\nJava Backend Developer with 4 years of experience delivering practical software solutions. Experienced in\nmodern tools, teamwork, problem solving, and project development.\nSKILLS\nJava, Spring Boot, Spring Security, Hibernate, JPA, MySQL, PostgreSQL, Redis, Docker\nEXPERIENCE\nWorked as a Java Backend Developer at DemoTech Solutions for 4 years, contributing to production projects,\ndocumentation, testing, and continuous improvement.\nEDUCATION\nBachelor's degree in Computer Science / Information Technology\nPROJECTS\nBanking API gateway; loan processing microservices\nCERTIFICATIONS\nRelevant professional certification and online technical coursework.",
+    "candidateName": "Karthik Reddy",
+    "email": "karthik.candidate@example.com",
+    "phone": "+91 90000 0003",
+    "skills": {
+      "programming": [
+        "Java"
+      ],
+      "frameworks": [
+        "Spring Boot",
+        "Spring Security",
+        "Hibernate",
+        "JPA"
+      ],
+      "databases": [
+        "MySQL",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "tools": [
+        "Docker"
+      ],
+      "softSkills": [
+        "Teamwork",
+        "Problem Solving"
+      ]
+    },
+    "education": [
+      {
+        "degree": "Bachelor's degree in Computer Science / Information Technology",
+        "institution": "",
+        "year": "",
+        "gpa": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "Banking API gateway",
+        "description": "Developed a Banking API gateway system.",
+        "technologies": []
+      },
+      {
+        "name": "Loan processing microservices",
+        "description": "Built loan processing microservices.",
+        "technologies": []
+      }
+    ],
+    "experience": [
+      {
+        "title": "Java Backend Developer",
+        "company": "DemoTech Solutions",
+        "duration": "4 years",
+        "description": "Contributed to production projects, documentation, testing, and continuous improvement."
+      }
+    ],
+    "certifications": [
+      "Relevant professional certification and online technical coursework"
+    ],
+    "achievements": [],
+    "aiScore": 62,
+    "atsScore": 60,
+    "grammarScore": 85,
+    "formattingScore": 55,
+    "readabilityScore": 75,
+    "aiSummary": "Karthik Reddy is a Java Backend Developer with 4 years of experience focusing on backend software development. He possesses foundational experience with modern Java frameworks like Spring Boot, ORMs, SQL/NoSQL databases, and containerization with Docker. His project background includes work on banking API gateways and microservices. However, the resume relies on vague summaries and lacks specific dates, university details, and quantifiable business achievements.",
+    "strengths": [
+      "Relevant and in-demand core Java backend skill set (Spring Boot, Docker, Redis, PostgreSQL).",
+      "Domain experience in financial/banking systems (API gateway, microservices).",
+      "Concise profile focused clearly on backend engineering."
+    ],
+    "weaknesses": [
+      "Missing exact employment dates (month/year) and education graduation dates.",
+      "Lacks measurable achievements, metrics, or detailed responsibilities in experience.",
+      "Vague certification and institution descriptions."
+    ],
+    "missingSections": [
+      "Employment Dates",
+      "Specific College/University Name",
+      "Quantifiable Achievements"
+    ],
+    "suggestions": [
+      "Add explicit employment start and end dates (e.g., MM/YYYY - MM/YYYY) for DemoTech Solutions.",
+      "Elaborate on experience using bullet points with action verbs and quantifiable results (e.g., 'Improved API response time by 20%').",
+      "Specify the formal name of the educational institution and exact names of completed certifications.",
+      "Provide technical details and architecture responsibilities under the project descriptions."
+    ],
+    "recommendations": "The candidate has a desirable technical stack, but the resume requires substantial enhancement in formatting, explicit details, and quantifiable bullet points to stand out to hiring managers and pass competitive ATS screenings.",
+    "_id": "36ce013ea3d7322f6ebcfc00",
+    "createdAt": "2026-08-27T13:52:07.440Z",
+    "updatedAt": "2026-08-28T03:14:36.067Z",
+    "jobMatch": "87cc836a840e442ea2a6ad16",
+    "matchScores": {
+      "overall": 45,
+      "skill": 30,
+      "experience": 65,
+      "education": 75,
+      "keyword": 35
+    },
+    "matchedSkills": [],
+    "missingSkills": [
+      "MongoDB",
+      "React",
+      "Node.js",
+      "AI / Machine Learning"
+    ],
+    "matchRecommendation": "Weak Match"
+  },
+  {
+    "filename": "1787838667422-317474930-05_Vivek_Nair.pdf",
+    "originalName": "05_Vivek_Nair.pdf",
+    "fileSize": 2308,
+    "mimeType": "application/pdf",
+    "extractedText": "\n\nVivek Nair\nDevOps Engineer\nvivek.candidate@example.com | +91 90000 0005\nPROFESSIONAL SUMMARY\nDevOps Engineer with 5 years of experience delivering practical software solutions. Experienced in modern\ntools, teamwork, problem solving, and project development.\nSKILLS\nAWS, Docker, Kubernetes, Jenkins, GitHub Actions, Terraform, Linux, Bash, Prometheus, Grafana\nEXPERIENCE\nWorked as a DevOps Engineer at DemoTech Solutions for 5 years, contributing to production projects,\ndocumentation, testing, and continuous improvement.\nEDUCATION\nBachelor's degree in Computer Science / Information Technology\nPROJECTS\nKubernetes deployment platform; CI/CD pipeline\nCERTIFICATIONS\nRelevant professional certification and online technical coursework.",
+    "candidateName": "Vivek Nair",
+    "email": "vivek.candidate@example.com",
+    "phone": "+91 90000 0005",
+    "skills": {
+      "programming": [
+        "Bash"
+      ],
+      "frameworks": [],
+      "databases": [],
+      "tools": [
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Jenkins",
+        "GitHub Actions",
+        "Terraform",
+        "Linux",
+        "Prometheus",
+        "Grafana"
+      ],
+      "softSkills": [
+        "teamwork",
+        "problem solving"
+      ]
+    },
+    "education": [
+      {
+        "degree": "Bachelor's degree in Computer Science / Information Technology",
+        "institution": "",
+        "year": "",
+        "gpa": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "Kubernetes deployment platform",
+        "description": "Kubernetes deployment platform",
+        "technologies": [
+          "Kubernetes"
+        ]
+      },
+      {
+        "name": "CI/CD pipeline",
+        "description": "CI/CD pipeline",
+        "technologies": []
+      }
+    ],
+    "experience": [
+      {
+        "title": "DevOps Engineer",
+        "company": "DemoTech Solutions",
+        "duration": "5 years",
+        "description": "Contributed to production projects, documentation, testing, and continuous improvement."
+      }
+    ],
+    "certifications": [
+      "Relevant professional certification and online technical coursework."
+    ],
+    "achievements": [],
+    "aiScore": 55,
+    "atsScore": 60,
+    "grammarScore": 90,
+    "formattingScore": 50,
+    "readabilityScore": 70,
+    "aiSummary": "Vivek Nair is a DevOps Engineer with 5 years of experience in cloud technologies, containerization, and automation tools like AWS, Docker, and Kubernetes. While he possesses strong foundational technical skills, his resume lacks quantifiable metrics, specific project details, and employment dates. Expanding on concrete achievements and clarifying certifications would significantly enhance his profile.",
+    "strengths": [
+      "Solid core DevOps skillset including Docker, Kubernetes, Terraform, and AWS.",
+      "Clear career direction and focus on infrastructure and CI/CD tools.",
+      "Good inclusion of monitoring and logging tools like Prometheus and Grafana."
+    ],
+    "weaknesses": [
+      "Lacks specific, quantifiable achievements and metrics (e.g., deployment time reductions, pipeline efficiency).",
+      "Work experience entry is vague and missing clear start/end dates.",
+      "Education section omits the institution name and graduation year.",
+      "Certifications entry uses generic placeholder text rather than listing explicit credential names."
+    ],
+    "missingSections": [
+      "Employment Dates",
+      "Institution Names",
+      "Honors & Awards"
+    ],
+    "suggestions": [
+      "Include specific start and end dates (month/year) for your role at DemoTech Solutions.",
+      "Quantify your accomplishments using action verbs and metrics (e.g., 'Reduced CI/CD build times by 35%').",
+      "Specify exact names of earned certifications and the institution/university for your degree.",
+      "Elaborate on project descriptions to detail architectural choices, technical challenges, and tools used."
+    ],
+    "recommendations": "The candidate has strong foundational DevOps skills, but the resume requires significant enhancement. Adding exact dates, institution details, specific certification titles, and measurable project outcomes will make this resume competitive for industry roles.",
+    "_id": "a3f1a7dc817460b9fe3718f0",
+    "createdAt": "2026-08-27T13:52:28.187Z",
+    "updatedAt": "2026-08-28T03:14:36.111Z",
+    "jobMatch": "87cc836a840e442ea2a6ad16",
+    "matchScores": {
+      "overall": 40,
+      "skill": 20,
+      "experience": 75,
+      "education": 75,
+      "keyword": 30
+    },
+    "matchedSkills": [],
+    "missingSkills": [
+      "MongoDB",
+      "React",
+      "Node.js",
+      "AI / Machine Learning"
+    ],
+    "matchRecommendation": "Weak Match"
+  },
+  {
+    "filename": "1787838667422-956363004-06_Ananya_Bose.pdf",
+    "originalName": "06_Ananya_Bose.pdf",
+    "fileSize": 2293,
+    "mimeType": "application/pdf",
+    "extractedText": "\n\nAnanya Bose\nMobile App Developer\nananya.candidate@example.com | +91 90000 0006\nPROFESSIONAL SUMMARY\nMobile App Developer with 3 years of experience delivering practical software solutions. Experienced in\nmodern tools, teamwork, problem solving, and project development.\nSKILLS\nFlutter, Dart, Firebase, Android, REST APIs, SQLite, Riverpod, Git, Figma\nEXPERIENCE\nWorked as a Mobile App Developer at DemoTech Solutions for 3 years, contributing to production projects,\ndocumentation, testing, and continuous improvement.\nEDUCATION\nBachelor's degree in Computer Science / Information Technology\nPROJECTS\nCampus companion app; fitness tracker\nCERTIFICATIONS\nRelevant professional certification and online technical coursework.",
+    "candidateName": "Ananya Bose",
+    "email": "ananya.candidate@example.com",
+    "phone": "+91 90000 0006",
+    "skills": {
+      "programming": [
+        "Dart"
+      ],
+      "frameworks": [
+        "Flutter",
+        "Riverpod",
+        "Android"
+      ],
+      "databases": [
+        "Firebase",
+        "SQLite"
+      ],
+      "tools": [
+        "REST APIs",
+        "Git",
+        "Figma"
+      ],
+      "softSkills": [
+        "Teamwork",
+        "Problem Solving"
+      ]
+    },
+    "education": [
+      {
+        "degree": "Bachelor's degree in Computer Science / Information Technology",
+        "institution": "",
+        "year": "",
+        "gpa": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "Campus Companion App",
+        "description": "Mobile application developed for campus utility and management.",
+        "technologies": []
+      },
+      {
+        "name": "Fitness Tracker",
+        "description": "Mobile tracking application for user fitness activities.",
+        "technologies": []
+      }
+    ],
+    "experience": [
+      {
+        "title": "Mobile App Developer",
+        "company": "DemoTech Solutions",
+        "duration": "3 years",
+        "description": "Worked as a Mobile App Developer contributing to production projects, documentation, testing, and continuous improvement."
+      }
+    ],
+    "certifications": [
+      "Relevant professional certification and online technical coursework"
+    ],
+    "achievements": [],
+    "aiScore": 62,
+    "atsScore": 58,
+    "grammarScore": 92,
+    "formattingScore": 55,
+    "readabilityScore": 75,
+    "aiSummary": "Ananya Bose is a Mobile App Developer with 3 years of hands-on experience specializing in Flutter, Dart, and Firebase development at DemoTech Solutions. She has a modern tech stack suitable for cross-platform app engineering. However, the resume lacks critical details such as concrete achievements, exact education institution names, project technologies, and bullet points. Re-structuring the experience with impact metrics will dramatically enhance her profile quality.",
+    "strengths": [
+      "Relevant mobile development tech stack (Flutter, Dart, Riverpod, Firebase)",
+      "Clean and concise initial structure with accurate contact details",
+      "Solid core experience of 3 years in full-lifecycle app development"
+    ],
+    "weaknesses": [
+      "Lack of quantified achievements or detailed responsibilities in experience section",
+      "Missing institution name and completion dates in Education",
+      "Vague project and certification details lacking tech specs and issuing bodies"
+    ],
+    "missingSections": [
+      "Achievements/Awards",
+      "Languages"
+    ],
+    "suggestions": [
+      "Add detailed bullet points under experience describing specific technical contributions, app performance optimizations, or download counts.",
+      "Include the name of the university or college and graduation year in the Education section.",
+      "Detail project descriptions by specifying technologies used, application architecture, and key features built.",
+      "Name exact professional certifications and issuing platforms (e.g., Google, Coursera) instead of a generic placeholder statement."
+    ],
+    "recommendations": "The candidate has a solid foundational skill set for mobile development in Flutter and Dart. To make this resume competitive for mid-level mobile engineering roles, the candidate must expand vague generic summaries into quantified, detailed bullet points highlighting specific projects, technical challenges solved, and measurable impact.",
+    "_id": "fba5eeeb0e63e61b883b6faf",
+    "createdAt": "2026-08-27T13:53:11.623Z",
+    "updatedAt": "2026-08-28T03:14:36.144Z",
+    "jobMatch": "87cc836a840e442ea2a6ad16",
+    "matchScores": {
+      "overall": 40,
+      "skill": 25,
+      "experience": 55,
+      "education": 75,
+      "keyword": 30
+    },
+    "matchedSkills": [],
+    "missingSkills": [
+      "MongoDB",
+      "React",
+      "Node.js",
+      "AI / Machine Learning"
+    ],
+    "matchRecommendation": "Weak Match"
+  },
+  {
+    "filename": "1787838667422-180945700-07_Rohan_Kapoor.pdf",
+    "originalName": "07_Rohan_Kapoor.pdf",
+    "fileSize": 2312,
+    "mimeType": "application/pdf",
+    "extractedText": "\n\nAnanya Bose\nMobile App Developer\nananya.candidate@example.com | +91 90000 0006\nPROFESSIONAL SUMMARY\nMobile App Developer with 3 years of experience delivering practical software solutions. Experienced in\nmodern tools, teamwork, problem solving, and project development.\nSKILLS\nFlutter, Dart, Firebase, Android, REST APIs, SQLite, Riverpod, Git, Figma\nEXPERIENCE\nWorked as a Mobile App Developer at DemoTech Solutions for 3 years, contributing to production projects,\ndocumentation, testing, and continuous improvement.\nEDUCATION\nBachelor's degree in Computer Science / Information Technology\nPROJECTS\nCampus companion app; fitness tracker\nCERTIFICATIONS\nRelevant professional certification and online technical coursework.",
+    "candidateName": "Ananya Bose",
+    "email": "ananya.candidate@example.com",
+    "phone": "+91 90000 0006",
+    "skills": {
+      "programming": [
+        "Dart"
+      ],
+      "frameworks": [
+        "Flutter",
+        "Riverpod"
+      ],
+      "databases": [
+        "SQLite",
+        "Firebase"
+      ],
+      "tools": [
+        "Android",
+        "REST APIs",
+        "Git",
+        "Figma"
+      ],
+      "softSkills": [
+        "Teamwork",
+        "Problem solving"
+      ]
+    },
+    "education": [
+      {
+        "degree": "Bachelor's degree in Computer Science / Information Technology",
+        "institution": "",
+        "year": "",
+        "gpa": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "Campus companion app",
+        "description": "Mobile application designed for campus utility and student engagement.",
+        "technologies": []
+      },
+      {
+        "name": "Fitness tracker",
+        "description": "Mobile application designed for tracking personal fitness activities.",
+        "technologies": []
+      }
+    ],
+    "experience": [
+      {
+        "title": "Mobile App Developer",
+        "company": "DemoTech Solutions",
+        "duration": "3 years",
+        "description": "Contributed to production projects, documentation, testing, and continuous improvement."
+      }
+    ],
+    "certifications": [
+      "Relevant professional certification and online technical coursework"
+    ],
+    "achievements": [],
+    "aiScore": 62,
+    "atsScore": 65,
+    "grammarScore": 85,
+    "formattingScore": 60,
+    "readabilityScore": 75,
+    "aiSummary": "Ananya Bose is a Mobile App Developer with 3 years of experience specializing in Flutter, Dart, and Firebase cross-platform app development. She has experience working on production projects, documentation, and testing at DemoTech Solutions. While she presents a modern technical stack, her resume currently relies on generic placeholders and lacks specific dates, university details, and quantifiable project achievements.",
+    "strengths": [
+      "In-demand technical core centered on modern Flutter, Dart, and state management (Riverpod)",
+      "Demonstrated experience across app lifecycle tasks including testing and documentation",
+      "Clean presentation with essential contact info and clear target role title"
+    ],
+    "weaknesses": [
+      "Lack of quantifiable metrics and specific accomplishments in the work experience section",
+      "Missing specific educational information such as university name and graduation date",
+      "Vague project descriptions without tech stack details or external links"
+    ],
+    "missingSections": [
+      "Employment Dates/Timeline",
+      "University or Institution Name",
+      "Links to Code Repositories or Live App Store Links"
+    ],
+    "suggestions": [
+      "Quantify career accomplishments at DemoTech Solutions (e.g., number of app downloads, app store rating improvements, bug reduction stats)",
+      "Provide full educational details including the exact degree title, institution name, and years attended",
+      "Elaborate on projects by specifying features implemented, architectural patterns used, and tech stack details",
+      "Replace generic certification placeholder text with exact titles of earned credentials and issuing organizations"
+    ],
+    "recommendations": "The candidate has a desirable mobile developer stack with Flutter and Dart. However, the resume reads like a draft profile due to generic placeholders. To make this resume competitive for hiring managers and ATS filters, the candidate should add specific project details, clear dates, named certifications, and metric-driven achievements.",
+    "_id": "23445d073dca9b5332d17ca2",
+    "createdAt": "2026-08-27T13:53:35.542Z",
+    "updatedAt": "2026-08-28T03:14:36.176Z",
+    "jobMatch": "87cc836a840e442ea2a6ad16",
+    "matchScores": {
+      "overall": 40,
+      "skill": 25,
+      "experience": 55,
+      "education": 75,
+      "keyword": 30
+    },
+    "matchedSkills": [],
+    "missingSkills": [
+      "MongoDB",
+      "React",
+      "Node.js",
+      "AI / Machine Learning"
+    ],
+    "matchRecommendation": "Weak Match"
+  },
+  {
+    "filename": "1787838667422-449169357-08_Ishita_Rao.pdf",
+    "originalName": "08_Ishita_Rao.pdf",
+    "fileSize": 2312,
+    "mimeType": "application/pdf",
+    "extractedText": "\n\nIshita Rao\nQA Automation Engineer\nishita.candidate@example.com | +91 90000 0008\nPROFESSIONAL SUMMARY\nQA Automation Engineer with 3 years of experience delivering practical software solutions. Experienced in\nmodern tools, teamwork, problem solving, and project development.\nSKILLS\nSelenium, Java, Python, Playwright, Cypress, Postman, REST Assured, TestNG, SQL, Jenkins\nEXPERIENCE\nWorked as a QA Automation Engineer at DemoTech Solutions for 3 years, contributing to production projects,\ndocumentation, testing, and continuous improvement.\nEDUCATION\nBachelor's degree in Computer Science / Information Technology\nPROJECTS\nE-commerce automation suite; API testing framework\nCERTIFICATIONS\nRelevant professional certification and online technical coursework.",
+    "candidateName": "Ishita Rao",
+    "email": "ishita.candidate@example.com",
+    "phone": "+91 90000 0008",
+    "skills": {
+      "programming": [
+        "Java",
+        "Python",
+        "SQL"
+      ],
+      "frameworks": [
+        "Selenium",
+        "Playwright",
+        "Cypress",
+        "REST Assured",
+        "TestNG"
+      ],
+      "databases": [
+        "SQL"
+      ],
+      "tools": [
+        "Postman",
+        "Jenkins"
+      ],
+      "softSkills": [
+        "Teamwork",
+        "Problem solving"
+      ]
+    },
+    "education": [
+      {
+        "degree": "Bachelor's degree in Computer Science / Information Technology",
+        "institution": "",
+        "year": "",
+        "gpa": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "E-commerce automation suite",
+        "description": "E-commerce automation suite development and execution.",
+        "technologies": []
+      },
+      {
+        "name": "API testing framework",
+        "description": "API testing framework development and integration.",
+        "technologies": []
+      }
+    ],
+    "experience": [
+      {
+        "title": "QA Automation Engineer",
+        "company": "DemoTech Solutions",
+        "duration": "3 years",
+        "description": "Contributed to production projects, documentation, testing, and continuous improvement."
+      }
+    ],
+    "certifications": [
+      "Relevant professional certification and online technical coursework"
+    ],
+    "achievements": [],
+    "aiScore": 62,
+    "atsScore": 58,
+    "grammarScore": 90,
+    "formattingScore": 60,
+    "readabilityScore": 80,
+    "aiSummary": "Ishita Rao is a QA Automation Engineer with 3 years of experience proficient in test automation frameworks including Selenium, Playwright, Cypress, and REST Assured. She has hands-on exposure to UI and API testing along with basic CI/CD tools like Jenkins. However, her resume is extremely sparse and lacks specific metrics, detailed project context, and institutional information.",
+    "strengths": [
+      "Relevant and in-demand automation tech stack (Selenium, Playwright, Cypress, REST Assured)",
+      "Experience across both web UI and API testing domains",
+      "Clear target role alignment as a QA Automation Engineer"
+    ],
+    "weaknesses": [
+      "Lack of quantifiable metrics or achievements in experience and project descriptions",
+      "Missing critical details in education like university name and graduation year",
+      "Generic placeholder statements for certifications and project descriptions"
+    ],
+    "missingSections": [
+      "Achievements/Awards",
+      "Detailed Responsibilities and Accomplishments"
+    ],
+    "suggestions": [
+      "Quantify work experience using action verbs and impact metrics (e.g., 'Automated 80%+ of regression test suite, cutting release cycles by 2 days')",
+      "Provide specific details for Education, including the university name and year of graduation",
+      "Elaborate on project details, explicitly mentioning the technologies used for each project",
+      "Replace generic certification text with the exact names and issuing bodies of completed certifications"
+    ],
+    "recommendations": "The candidate has a solid foundational skill set for a QA Automation Engineer, but the resume requires significant expansion. Incorporating measurable achievements, full educational details, and deeper descriptions of responsibilities will greatly increase ATS compatibility and recruiter interest.",
+    "_id": "a73c8f6a265bbce5fd762978",
+    "createdAt": "2026-08-27T13:53:58.892Z",
+    "updatedAt": "2026-08-28T03:14:36.220Z",
+    "jobMatch": "87cc836a840e442ea2a6ad16",
+    "matchScores": {
+      "overall": 38,
+      "skill": 20,
+      "experience": 55,
+      "education": 75,
+      "keyword": 25
+    },
+    "matchedSkills": [],
+    "missingSkills": [
+      "MongoDB",
+      "React",
+      "Node.js",
+      "AI / Machine Learning"
+    ],
+    "matchRecommendation": "Weak Match"
+  },
+  {
+    "filename": "1787838667422-206054140-09_Sanjay_Kumar.pdf",
+    "originalName": "09_Sanjay_Kumar.pdf",
+    "fileSize": 2323,
+    "mimeType": "application/pdf",
+    "extractedText": "\n\nSanjay Kumar\nAI/ML Engineer\nsanjay.candidate@example.com | +91 90000 0009\nPROFESSIONAL SUMMARY\nAI/ML Engineer with 3 years of experience delivering practical software solutions. Experienced in modern\ntools, teamwork, problem solving, and project development.\nSKILLS\nPython, PyTorch, TensorFlow, OpenCV, NLP, Transformers, Hugging Face, FastAPI, Docker\nEXPERIENCE\nWorked as a AI/ML Engineer at DemoTech Solutions for 3 years, contributing to production projects,\ndocumentation, testing, and continuous improvement.\nEDUCATION\nBachelor's degree in Computer Science / Information Technology\nPROJECTS\nDocument classifier; image defect detection; resume skill extractor\nCERTIFICATIONS\nRelevant professional certification and online technical coursework.",
+    "candidateName": "Sanjay Kumar",
+    "email": "sanjay.candidate@example.com",
+    "phone": "+91 90000 0009",
+    "skills": {
+      "programming": [
+        "Python"
+      ],
+      "frameworks": [
+        "PyTorch",
+        "TensorFlow",
+        "OpenCV",
+        "NLP",
+        "Transformers",
+        "Hugging Face",
+        "FastAPI"
+      ],
+      "databases": [],
+      "tools": [
+        "Docker"
+      ],
+      "softSkills": [
+        "Teamwork",
+        "Problem solving"
+      ]
+    },
+    "education": [
+      {
+        "degree": "Bachelor's degree in Computer Science / Information Technology",
+        "institution": "",
+        "year": "",
+        "gpa": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "Document classifier",
+        "description": "Document classification project using NLP techniques.",
+        "technologies": [
+          "Python",
+          "NLP",
+          "Transformers"
+        ]
+      },
+      {
+        "name": "Image defect detection",
+        "description": "Computer vision system built to detect image defects.",
+        "technologies": [
+          "Python",
+          "OpenCV",
+          "PyTorch"
+        ]
+      },
+      {
+        "name": "Resume skill extractor",
+        "description": "Automated tool designed to extract key candidate skills from resume text.",
+        "technologies": [
+          "Python",
+          "NLP",
+          "Hugging Face"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "title": "AI/ML Engineer",
+        "company": "DemoTech Solutions",
+        "duration": "3 years",
+        "description": "Contributed to production projects, documentation, testing, and continuous improvement."
+      }
+    ],
+    "certifications": [
+      "Relevant professional certification and online technical coursework"
+    ],
+    "achievements": [],
+    "aiScore": 65,
+    "atsScore": 62,
+    "grammarScore": 82,
+    "formattingScore": 60,
+    "readabilityScore": 75,
+    "aiSummary": "Sanjay Kumar is an AI/ML Engineer with 3 years of experience specializing in Python, computer vision, and NLP frameworks such as PyTorch, TensorFlow, OpenCV, and Hugging Face. He has worked at DemoTech Solutions on production deployment, testing, and documentation. While his technical skills align well with modern machine learning roles, his resume lacks quantifiable results, project details, and explicit education metadata.",
+    "strengths": [
+      "Strong tech stack covering core AI/ML frameworks (PyTorch, TensorFlow, Hugging Face)",
+      "Clear role focus targeting AI/ML Engineering",
+      "Solid range of relevant projects covering NLP and Computer Vision"
+    ],
+    "weaknesses": [
+      "Lacks quantitative metrics or detailed impact descriptions in the work experience section",
+      "Missing key educational details such as institution name and graduation year",
+      "Generic certification listing without specific credentials or issuing organizations",
+      "Minor grammatical oversight ('a AI/ML Engineer' instead of 'an AI/ML Engineer')"
+    ],
+    "missingSections": [
+      "Achievements / Awards",
+      "Links (LinkedIn, GitHub, Portfolio)",
+      "Languages"
+    ],
+    "suggestions": [
+      "Quantify your accomplishments using action verbs and data (e.g., 'Improved model accuracy by 15%')",
+      "Add specific details to education including university name and graduation date",
+      "List exact names, dates, and issuing bodies for your professional certifications",
+      "Include links to GitHub or live project demos to showcase project work effectively"
+    ],
+    "recommendations": "Sanjay possesses a strong technical foundation in AI/ML engineering, but the resume requires substantial detail enhancement. Adding measurable impact to bullet points, specifying project tools/outcomes, and filling in missing dates and education details will significantly improve his ATS match rate and recruiter engagement.",
+    "_id": "aeb62acd97aef4828669b982",
+    "createdAt": "2026-08-27T13:54:16.128Z",
+    "updatedAt": "2026-08-28T03:14:36.255Z",
+    "jobMatch": "87cc836a840e442ea2a6ad16",
+    "matchScores": {
+      "overall": 58,
+      "skill": 55,
+      "experience": 55,
+      "education": 75,
+      "keyword": 55
+    },
+    "matchedSkills": [],
+    "missingSkills": [
+      "MongoDB",
+      "React",
+      "Node.js"
+    ],
+    "matchRecommendation": "Average Match"
+  },
+  {
+    "filename": "1787838667422-259170653-10_Neha_Thomas.pdf",
+    "originalName": "10_Neha_Thomas.pdf",
+    "fileSize": 2321,
+    "mimeType": "application/pdf",
+    "extractedText": "\n\nSanjay Kumar\nAI/ML Engineer\nsanjay.candidate@example.com | +91 90000 0009\nPROFESSIONAL SUMMARY\nAI/ML Engineer with 3 years of experience delivering practical software solutions. Experienced in modern\ntools, teamwork, problem solving, and project development.\nSKILLS\nPython, PyTorch, TensorFlow, OpenCV, NLP, Transformers, Hugging Face, FastAPI, Docker\nEXPERIENCE\nWorked as a AI/ML Engineer at DemoTech Solutions for 3 years, contributing to production projects,\ndocumentation, testing, and continuous improvement.\nEDUCATION\nBachelor's degree in Computer Science / Information Technology\nPROJECTS\nDocument classifier; image defect detection; resume skill extractor\nCERTIFICATIONS\nRelevant professional certification and online technical coursework.",
+    "candidateName": "Sanjay Kumar",
+    "email": "sanjay.candidate@example.com",
+    "phone": "+91 90000 0009",
+    "skills": {
+      "programming": [
+        "Python"
+      ],
+      "frameworks": [
+        "PyTorch",
+        "TensorFlow",
+        "OpenCV",
+        "NLP",
+        "Transformers",
+        "Hugging Face",
+        "FastAPI"
+      ],
+      "databases": [],
+      "tools": [
+        "Docker"
+      ],
+      "softSkills": [
+        "Teamwork",
+        "Problem solving"
+      ]
+    },
+    "education": [
+      {
+        "degree": "Bachelor's degree in Computer Science / Information Technology",
+        "institution": "",
+        "year": "",
+        "gpa": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "Document classifier",
+        "description": "",
+        "technologies": []
+      },
+      {
+        "name": "Image defect detection",
+        "description": "",
+        "technologies": []
+      },
+      {
+        "name": "Resume skill extractor",
+        "description": "",
+        "technologies": []
+      }
+    ],
+    "experience": [
+      {
+        "title": "AI/ML Engineer",
+        "company": "DemoTech Solutions",
+        "duration": "3 years",
+        "description": "Contributing to production projects, documentation, testing, and continuous improvement."
+      }
+    ],
+    "certifications": [
+      "Relevant professional certification and online technical coursework."
+    ],
+    "achievements": [],
+    "aiScore": 62,
+    "atsScore": 68,
+    "grammarScore": 85,
+    "formattingScore": 55,
+    "readabilityScore": 72,
+    "aiSummary": "Sanjay Kumar is an AI/ML Engineer with 3 years of hands-on experience utilizing core technologies like Python, PyTorch, TensorFlow, and Docker. He has worked on production projects covering natural language processing and computer vision at DemoTech Solutions. However, the resume is overly concise and lacks critical details such as measurable achievements, specific project breakdowns, and institution details. Expanding on these areas will greatly enhance his candidate profile.",
+    "strengths": [
+      "Strong technical skill set matching modern AI/ML job requirements (PyTorch, Hugging Face, FastAPI, Docker)",
+      "Practical background covering both NLP and Computer Vision fields",
+      "Clean and standard contact details present"
+    ],
+    "weaknesses": [
+      "Lacks quantifiable achievements and metrics (e.g., model performance improvements, latency reduction)",
+      "Generic experience descriptions without specific responsibilities or deliverables",
+      "Missing key educational details such as institution name and graduation year"
+    ],
+    "missingSections": [
+      "Quantified Achievements",
+      "Education Timeline & Institution",
+      "Detailed Project Descriptions"
+    ],
+    "suggestions": [
+      "Include specific metrics (e.g., 'Improved document classification accuracy by 15% using Transformers') to demonstrate impact.",
+      "Elaborate on the listed projects by detailing the technical architecture, dataset sizes, and key results.",
+      "Provide full details in the Education section, including the university/college name and graduation year.",
+      "Specify explicit start and end dates for employment at DemoTech Solutions."
+    ],
+    "recommendations": "The candidate has a solid core skill set for an AI/ML role, but the resume requires significant elaboration. Adding metrics, clarifying work timelines, and enriching project descriptions will make this profile substantially more competitive for mid-level engineering positions.",
+    "_id": "5e1d2c27c69dfd8a99c32dc6",
+    "createdAt": "2026-08-27T13:54:38.319Z",
+    "updatedAt": "2026-08-28T03:14:36.293Z",
+    "jobMatch": "87cc836a840e442ea2a6ad16",
+    "matchScores": {
+      "overall": 58,
+      "skill": 55,
+      "experience": 55,
+      "education": 75,
+      "keyword": 55
+    },
+    "matchedSkills": [],
+    "missingSkills": [
+      "MongoDB",
+      "React",
+      "Node.js"
+    ],
+    "matchRecommendation": "Average Match"
+  },
+  {
+    "filename": "1787838667422-793136327-01_Arjun_Menon.pdf",
+    "originalName": "01_Arjun_Menon.pdf",
+    "fileSize": 2316,
+    "mimeType": "application/pdf",
+    "extractedText": "\n\nArjun Menon\nFull Stack Developer\narjun.candidate@example.com | +91 90000 0001\nPROFESSIONAL SUMMARY\nFull Stack Developer with 3 years of experience delivering practical software solutions. Experienced in modern\ntools, teamwork, problem solving, and project development.\nSKILLS\nReact.js, Node.js, Express.js, MongoDB, JavaScript, TypeScript, REST APIs, JWT\nEXPERIENCE\nWorked as a Full Stack Developer at DemoTech Solutions for 3 years, contributing to production projects,\ndocumentation, testing, and continuous improvement.\nEDUCATION\nBachelor's degree in Computer Science / Information Technology\nPROJECTS\nMERN e-commerce platform; recruitment dashboard\nCERTIFICATIONS\nRelevant professional certification and online technical coursework.",
+    "candidateName": "Arjun Menon",
+    "email": "arjun.candidate@example.com",
+    "phone": "+91 90000 0001",
+    "skills": {
+      "programming": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "frameworks": [
+        "React.js",
+        "Node.js",
+        "Express.js"
+      ],
+      "databases": [
+        "MongoDB"
+      ],
+      "tools": [
+        "REST APIs",
+        "JWT"
+      ],
+      "softSkills": [
+        "Teamwork",
+        "Problem solving"
+      ]
+    },
+    "education": [
+      {
+        "degree": "Bachelor's degree in Computer Science / Information Technology",
+        "institution": "",
+        "year": "",
+        "gpa": ""
+      }
+    ],
+    "projects": [
+      {
+        "name": "MERN e-commerce platform",
+        "description": "MERN e-commerce platform",
+        "technologies": [
+          "MongoDB",
+          "Express.js",
+          "React.js",
+          "Node.js"
+        ]
+      },
+      {
+        "name": "Recruitment dashboard",
+        "description": "Recruitment dashboard",
+        "technologies": []
+      }
+    ],
+    "experience": [
+      {
+        "title": "Full Stack Developer",
+        "company": "DemoTech Solutions",
+        "duration": "3 years",
+        "description": "Worked as a Full Stack Developer at DemoTech Solutions for 3 years, contributing to production projects, documentation, testing, and continuous improvement."
+      }
+    ],
+    "certifications": [
+      "Relevant professional certification and online technical coursework"
+    ],
+    "achievements": [],
+    "aiScore": 58,
+    "atsScore": 62,
+    "grammarScore": 85,
+    "formattingScore": 55,
+    "readabilityScore": 70,
+    "aiSummary": "Arjun Menon is a Full Stack Developer with 3 years of experience focused on web development using JavaScript, TypeScript, and the MERN stack. He worked at DemoTech Solutions contributing to production software, testing, and documentation. While his technical skills are relevant, the resume lacks details such as specific dates, university names, and quantifiable achievements.",
+    "strengths": [
+      "Core competencies in modern full-stack technologies like MERN stack and TypeScript",
+      "Clean and concise structure with clear contact information",
+      "Hands-on experience with production projects and web dashboards"
+    ],
+    "weaknesses": [
+      "Lacks specific employment dates and named educational institutions",
+      "Generic experience descriptions without metrics or measurable impact",
+      "Vague certification descriptions without official names or credentials"
+    ],
+    "missingSections": [
+      "Achievements / Awards",
+      "Social Profiles (LinkedIn / GitHub)",
+      "Languages"
+    ],
+    "suggestions": [
+      "Include specific employment dates (Month/Year) and the exact name of the educational institution",
+      "Quantify achievements in experience and project sections using metrics and results",
+      "List official certification names, issuing organizations, and completion dates"
+    ],
+    "recommendations": "The candidate has a solid foundational skill set for full-stack roles, but the resume requires significantly more detail, impact metrics, and specific timeline details to stand out to recruiters and pass ATS filters.",
+    "_id": "2a86bf7ff156df954135c0e3",
+    "createdAt": "2026-08-27T13:55:02.526Z",
+    "updatedAt": "2026-08-28T03:14:36.328Z",
+    "jobMatch": "87cc836a840e442ea2a6ad16",
+    "matchScores": {
+      "overall": 72,
+      "skill": 90,
+      "experience": 55,
+      "education": 75,
+      "keyword": 75
+    },
+    "matchedSkills": [
+      "MongoDB",
+      "React",
+      "Node.js"
+    ],
+    "missingSkills": [],
+    "matchRecommendation": "Strong Match"
   }
 ]

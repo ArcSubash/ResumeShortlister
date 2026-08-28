@@ -14,5 +14,22 @@
     "_id": "87cc836a840e442ea2a6ad16",
     "createdAt": "2026-07-09T09:41:58.174Z",
     "updatedAt": "2026-07-09T09:41:58.179Z"
+  },
+  {
+    "title": "AI Developer",
+    "company": "Amazon",
+    "description": "We need a AI developer, And Prompt Engineers",
+    "requiredSkills": [
+      "Ai Skills",
+      "Node.js",
+      "React",
+      "Prompt Engineering"
+    ],
+    "experience": "3-5 Years",
+    "location": "On-Site",
+    "salary": "120k-150k",
+    "_id": "0b581f4284f8665729147520",
+    "createdAt": "2026-08-27T13:43:37.019Z",
+    "updatedAt": "2026-08-27T13:43:37.020Z"
   }
 ]
